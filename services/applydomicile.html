@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Apply for Domicile Certificate from MANTOO COMPUTERS.">
+<meta name="theme-color" content="#0b3d2e">
+<title>Apply for Domicile | MANTOO COMPUTERS</title>
+<link rel="icon" href="/src/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+:root{
+  --f950:#06251c;--f900:#0b3d2e;--f800:#0f4d3a;--f700:#146348;--f600:#1a7a58;
+  --m100:#e3f5ec;--m50:#f0faf5;
+  --a500:#f59e0b;--a600:#d97706;--a400:#fbbf24;--a50:#fffbeb;
+  --ink:#10231c;--inks:#3d5a4f;--mut:#5f7a6f;
+  --line:#d9e8e1;--lines:#e9f2ee;
+  --bg:#f4faf7;--w:#fff;
+  --red:#dc2626;--grn:#16a34a;--blu:#2563eb;
+  --sh-sm:0 2px 10px rgba(6,37,28,.05);
+  --sh-md:0 10px 30px rgba(6,37,28,.09);
+  --sh-lg:0 24px 60px rgba(6,37,28,.14);
+  --sh-xl:0 32px 100px rgba(6,37,28,.25);
+  --ease:cubic-bezier(.4,0,.2,1);
+  --ease-o:cubic-bezier(.16,1,.3,1);
+  --ease-s:cubic-bezier(.34,1.56,.64,1);
+  --fd:'Plus Jakarta Sans',system-ui,sans-serif;
+  --fb:'Inter',system-ui,sans-serif;
+  --hh:76px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--ink);background:var(--bg);line-height:1.65;
+  display:flex;flex-direction:column;min-height:100vh;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button,input,select,textarea{font-family:inherit}
+ul{list-style:none}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* HEADER */
+header.site-header{background:rgba(255,255,255,.92);backdrop-filter:saturate(180%) blur(20px);
+  border-bottom:1px solid rgba(217,232,225,.8);position:sticky;top:0;z-index:100;
+  transition:box-shadow .35s var(--ease)}
+header.site-header.scrolled{background:rgba(255,255,255,.98);box-shadow:0 8px 32px rgba(6,37,28,.1)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:var(--hh)}
+.brand{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.brand img{width:48px;height:48px;object-fit:contain;border-radius:14px;
+  background:linear-gradient(135deg,var(--m50),var(--m100));padding:4px;box-shadow:0 2px 10px rgba(11,61,46,.12)}
+.brand-text{display:flex;flex-direction:column;line-height:1.15}
+.brand-text strong{font-family:var(--fd);font-size:16.5px;font-weight:800;color:var(--f800)}
+.brand-text strong .accent{color:var(--a600)}
+.brand-text small{font-size:9.5px;letter-spacing:1.4px;color:var(--mut);font-weight:700;margin-top:3px;text-transform:uppercase}
+.nav-links{display:flex;align-items:center;gap:2px;font-size:14px;font-weight:600;
+  background:var(--m50);padding:5px;border-radius:100px;border:1px solid var(--lines)}
+.nav-links a{padding:9px 15px;border-radius:100px;color:var(--inks);transition:.25s;white-space:nowrap}
+.nav-links a:hover{color:var(--f700);background:var(--w);box-shadow:0 2px 8px rgba(6,37,28,.08)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 22px;
+  border-radius:12px;font-weight:700;font-family:var(--fd);background:var(--f600);color:#fff;
+  border:0;cursor:pointer;transition:background .2s,transform .2s var(--ease-s),box-shadow .25s;
+  font-size:15px;line-height:1.2;white-space:nowrap}
+.btn:hover{background:var(--f700);box-shadow:0 8px 24px rgba(20,99,72,.28);transform:translateY(-2px)}
+.btn:disabled{opacity:.6;cursor:not-allowed;transform:none;box-shadow:none}
+.btn i{font-size:14px;flex-shrink:0}
+.btn.amber{background:linear-gradient(135deg,var(--a500),var(--a600));color:#fff;box-shadow:0 6px 20px rgba(245,158,11,.25)}
+.btn.amber:hover{background:linear-gradient(135deg,var(--a400),var(--a500))}
+.btn.outline{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn.outline:hover{border-color:var(--f600);color:var(--f700);background:var(--m50);box-shadow:none}
+.btn.danger{background:transparent;color:var(--red);border:1.5px solid var(--red)}
+.btn.danger:hover{background:#fef2f2;border-color:var(--red);box-shadow:none}
+.hamburger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  width:46px;height:46px;border:1px solid var(--lines);background:var(--m50);cursor:pointer;border-radius:13px}
+.hamburger span{display:block;width:20px;height:2.5px;background:var(--f800);border-radius:2px;transition:.4s var(--ease-s)}
+.hamburger.active span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.hamburger.active span:nth-child(2){opacity:0;transform:scaleX(0)}
+.hamburger.active span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+
+/* MOBILE MENU */
+.mobile-menu{position:fixed;inset:0;background:rgba(6,37,28,.55);backdrop-filter:blur(8px);
+  z-index:999;opacity:0;visibility:hidden;transition:.4s var(--ease)}
+.mobile-menu.open{opacity:1;visibility:visible}
+.mobile-menu-panel{position:absolute;top:0;right:0;width:min(340px,88%);height:100%;background:#fff;
+  padding:86px 22px 36px;display:flex;flex-direction:column;gap:4px;transform:translateX(100%);
+  transition:transform .45s var(--ease-o);box-shadow:-16px 0 50px rgba(0,0,0,.2);overflow-y:auto}
+.mobile-menu.open .mobile-menu-panel{transform:translateX(0)}
+.mobile-menu-close{position:absolute;top:22px;right:22px;width:44px;height:44px;border-radius:13px;
+  border:none;background:var(--m50);color:var(--f800);font-size:19px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center}
+.mobile-menu-panel a.m-link{display:flex;align-items:center;gap:13px;padding:14px;border-radius:13px;
+  font-size:15.5px;font-weight:600;color:var(--f800)}
+.mobile-menu-panel a.m-link:hover{background:var(--m50)}
+.mobile-menu-panel a.m-link .m-icon{width:38px;height:38px;border-radius:11px;background:var(--m100);
+  display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:16px;color:var(--f700)}
+
+/* HERO */
+.page-hero{background:linear-gradient(135deg,var(--f950) 0%,var(--f800) 45%,var(--f600) 100%);
+  color:#fff;padding:56px 0 96px;position:relative;overflow:hidden;text-align:center;isolation:isolate}
+.page-hero::after{content:'';position:absolute;bottom:-55%;right:-10%;width:560px;height:560px;
+  background:radial-gradient(circle,rgba(245,158,11,.14),transparent 66%);border-radius:50%;pointer-events:none;z-index:-1}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;letter-spacing:1.6px;
+  text-transform:uppercase;color:var(--a400);margin-bottom:14px;background:rgba(245,158,11,.1);
+  padding:7px 15px;border-radius:100px;border:1px solid rgba(245,158,11,.25)}
+.eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--a400);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.6;transform:scale(1.3)}}
+.page-hero h1{font-family:var(--fd);font-size:clamp(30px,4.6vw,46px);font-weight:800;
+  line-height:1.08;letter-spacing:-1.6px;margin-bottom:14px}
+.page-hero h1 .accent{background:linear-gradient(135deg,var(--a400),var(--a500));
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.page-hero p{color:#d6ebe0;font-size:clamp(14px,1.6vw,16px);line-height:1.7;max-width:580px;margin:0 auto}
+
+/* TABS */
+.tabs-wrap{padding:20px 0 0;position:relative;z-index:3;margin-top:-40px;text-align:center}
+.tabs-pill{display:inline-flex;gap:6px;background:#fff;padding:6px;border-radius:100px;
+  box-shadow:var(--sh-lg);border:1px solid var(--line)}
+.tab-btn{border:none;background:transparent;cursor:pointer;font-family:var(--fd);font-weight:800;
+  font-size:14.5px;padding:13px 26px;border-radius:100px;color:var(--f700);
+  display:inline-flex;align-items:center;gap:9px;transition:all .3s var(--ease);white-space:nowrap}
+.tab-btn i{font-size:14px;color:var(--a600);transition:color .3s}
+.tab-btn:hover{background:var(--m50)}
+.tab-btn.active{background:linear-gradient(135deg,var(--f700),var(--f600));color:#fff;
+  box-shadow:0 8px 22px rgba(20,99,72,.32)}
+.tab-btn.active i{color:var(--a400)}
+
+/* PANELS */
+.panel-wrap{padding:36px 0 84px}
+.panel{display:none;animation:pin .4s var(--ease-o)}
+.panel.active{display:block}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+
+/* FORM CARD */
+.form-card{background:#fff;border:1px solid var(--line);border-radius:32px;
+  box-shadow:var(--sh-xl);max-width:820px;margin:0 auto;overflow:hidden}
+.form-card-header{padding:28px 32px 4px;text-align:center}
+.form-card-icon{width:64px;height:64px;border-radius:18px;
+  background:linear-gradient(135deg,var(--f600),var(--f800));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;
+  box-shadow:0 12px 28px rgba(20,99,72,.3)}
+.form-card-header h2{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--f800);
+  letter-spacing:-.4px;margin-bottom:6px}
+.form-card-header p{font-size:13.5px;color:var(--mut)}
+
+/* FORM */
+.form-body{padding:24px 32px 32px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column}
+.form-group.full{grid-column:1/-1}
+.form-group label{font-size:11.5px;font-weight:700;color:var(--inks);text-transform:uppercase;
+  letter-spacing:.5px;margin-bottom:7px;display:flex;align-items:center;gap:6px}
+.form-group label i{color:var(--a600);font-size:12px}
+.form-group label .req{color:var(--red);font-weight:800}
+.form-control{width:100%;padding:13px 15px;border:1.5px solid var(--line);border-radius:12px;
+  font-size:15px;color:var(--ink);background:var(--bg);transition:.2s;outline:none}
+.form-control:focus{border-color:var(--f600);background:#fff;box-shadow:0 0 0 4px rgba(26,122,88,.12)}
+
+/* SECTION HEADING */
+.sub-head{grid-column:1/-1;font-family:var(--fd);font-size:14px;font-weight:800;color:var(--f800);
+  margin-top:6px;padding-bottom:6px;border-bottom:2px solid var(--m100);display:flex;align-items:center;gap:8px}
+.sub-head i{color:var(--a600)}
+
+/* FILE UPLOAD */
+.file-group{display:flex;flex-direction:column}
+.file-group label{font-size:11.5px;font-weight:700;color:var(--inks);text-transform:uppercase;
+  letter-spacing:.5px;margin-bottom:7px;display:flex;align-items:center;gap:6px}
+.file-group label i{color:var(--a600);font-size:12px}
+.file-group label .req{color:var(--red)}
+.file-upload-box{position:relative;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:10px;padding:22px 16px;border:2px dashed var(--line);
+  border-radius:14px;background:var(--bg);cursor:pointer;transition:.2s;text-align:center;min-height:150px}
+.file-upload-box:hover{border-color:var(--f600);background:var(--m50)}
+.file-upload-box.dragover{border-color:var(--a500);background:var(--a50)}
+.file-upload-box.has-file{border-color:var(--grn);background:#f0fdf4;border-style:solid}
+.file-upload-box input[type="file"]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.fu-icon{width:44px;height:44px;border-radius:12px;background:var(--m100);color:var(--f600);
+  display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.file-upload-box.has-file .fu-icon{background:#dcfce7;color:#15803d}
+.fu-text{font-size:13px;font-weight:700;color:var(--f800);line-height:1.4}
+.fu-hint{font-size:11.5px;color:var(--mut);font-weight:500}
+.fu-preview{width:100%;max-height:120px;object-fit:contain;border-radius:8px;margin-top:4px}
+.fu-remove{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;
+  border:none;background:#fee2e2;color:#b91c1c;cursor:pointer;font-size:12px;display:none;z-index:5}
+.file-upload-box.has-file .fu-remove{display:flex;align-items:center;justify-content:center}
+
+/* BUTTONS */
+.form-actions{grid-column:1/-1;display:flex;gap:12px;flex-wrap:wrap;margin-top:4px}
+.form-actions .btn{flex:1;min-width:140px;padding:15px 22px;font-size:15.5px;font-weight:800}
+
+/* RESULT */
+.result{display:none;padding:16px 18px;border-radius:14px;font-size:14px;line-height:1.6;
+  font-weight:600;grid-column:1/-1}
+.result.show{display:block;animation:fi .3s ease}
+.result.error{background:#fef2f2;color:var(--red);border:1px solid #fecaca}
+.result.success{background:#dcfce7;color:#15803d;border:1px solid #bbf7d0}
+.result.loading{background:var(--a50);color:var(--a600);border:1px solid #fde68a}
+@keyframes fi{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}
+
+/* TRACK */
+.track-card{background:#fff;border:1px solid var(--line);border-radius:32px;
+  box-shadow:var(--sh-xl);max-width:760px;margin:0 auto;overflow:hidden}
+.track-card-header{padding:28px 32px 4px;text-align:center}
+.track-card-icon{width:64px;height:64px;border-radius:18px;
+  background:linear-gradient(135deg,var(--a500),var(--a600));color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:26px;margin:0 auto 16px;
+  box-shadow:0 12px 28px rgba(245,158,11,.3)}
+.track-card-header h2{font-family:var(--fd);font-size:22px;font-weight:800;color:var(--f800);
+  letter-spacing:-.4px;margin-bottom:6px}
+.track-card-header p{font-size:13.5px;color:var(--mut)}
+.track-body{padding:24px 32px 32px;display:flex;flex-direction:column;gap:16px}
+.track-results{display:none;flex-direction:column;gap:20px}
+.track-results.show{display:flex}
+.app-card{background:#fff;border:1.5px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--sh-sm);transition:.3s}
+.app-card:hover{box-shadow:var(--sh-lg);transform:translateY(-3px)}
+.app-card-head{padding:18px 22px;background:var(--m50);border-bottom:1px solid var(--lines);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.app-id-badge{font-family:'Courier New',monospace;font-size:14px;font-weight:800;color:var(--f800);
+  background:#fff;border:1.5px dashed var(--f600);padding:7px 14px;border-radius:10px;letter-spacing:.4px}
+.app-status-pill{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:800;
+  padding:6px 14px;border-radius:100px;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap}
+.status-received{background:var(--a50);color:var(--a600);border:1px solid #fde68a}
+.status-progress{background:#eff6ff;color:var(--blu);border:1px solid #bfdbfe}
+.status-ready{background:#f0fdfa;color:#0d9488;border:1px solid #ccfbf1}
+.status-done{background:#dcfce7;color:#15803d;border:1px solid #bbf7d0}
+.app-card-body{padding:20px 22px}
+.app-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-bottom:16px}
+.app-detail{display:flex;align-items:flex-start;gap:10px}
+.app-detail .d-icon{width:32px;height:32px;border-radius:9px;background:var(--m50);
+  border:1px solid var(--lines);color:var(--f600);display:flex;align-items:center;justify-content:center;
+  font-size:12px;flex-shrink:0;margin-top:1px}
+.app-detail-text{min-width:0;flex:1}
+.app-detail-text small{display:block;font-size:10.5px;font-weight:700;color:var(--mut);
+  text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
+.app-detail-text strong{display:block;font-size:13.5px;color:var(--ink);font-weight:700;word-break:break-word}
+.app-remarks{background:var(--a50);border:1px solid #fde68a;border-radius:12px;
+  padding:14px 16px;display:flex;align-items:flex-start;gap:11px}
+.app-remarks.empty{background:var(--m50);border-color:#bbf7d0}
+.app-remarks .r-icon{width:30px;height:30px;border-radius:8px;background:rgba(245,158,11,.15);
+  color:var(--a600);display:flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0}
+.app-remarks.empty .r-icon{background:rgba(26,122,88,.12);color:var(--f700)}
+.app-remarks-text small{display:block;font-size:10.5px;font-weight:700;color:var(--a600);
+  text-transform:uppercase;letter-spacing:.5px;margin-bottom:3px}
+.app-remarks.empty .app-remarks-text small{color:var(--f700)}
+.app-remarks-text p{font-size:13.5px;color:var(--inks);font-weight:600;line-height:1.55;word-break:break-word}
+.download-cta{display:none;margin-top:12px;padding-top:14px;border-top:1px dashed var(--line)}
+.download-cta.show{display:block}
+.btn-download-domicile{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  width:100%;padding:15px 24px;border-radius:14px;
+  background:linear-gradient(135deg,#10b981,#059669);color:#fff;font-family:var(--fd);
+  font-size:15.5px;font-weight:800;text-decoration:none;box-shadow:0 8px 24px rgba(16,185,129,.3)}
+.btn-download-domicile:hover{background:linear-gradient(135deg,#059669,#047857)}
+.track-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px;padding-top:14px;border-top:1px dashed var(--line)}
+.track-actions .btn{flex:1;min-width:140px;padding:12px 18px;font-size:14px}
+.empty-state{text-align:center;padding:40px 20px;color:var(--mut)}
+.empty-state i{font-size:42px;color:var(--line);margin-bottom:14px;display:block}
+.empty-state h3{font-family:var(--fd);font-size:17px;font-weight:800;color:var(--f800);margin-bottom:6px}
+
+/* LOADER */
+.loader-overlay{position:fixed;inset:0;z-index:9999;background:rgba(6,37,28,.75);
+  backdrop-filter:blur(10px);display:none;place-items:center;padding:20px}
+.loader-overlay.show{display:grid;animation:oi .25s ease}
+@keyframes oi{from{opacity:0}to{opacity:1}}
+.loader-card{background:#fff;border-radius:22px;padding:38px 34px;text-align:center;
+  max-width:380px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.loader-rings{position:relative;width:100px;height:100px;margin:0 auto 22px}
+.loader-rings span{position:absolute;inset:0;border-radius:50%;border:4px solid transparent;
+  border-top-color:var(--f600);border-right-color:var(--f600);animation:spin 1.1s linear infinite}
+.loader-rings span:nth-child(2){inset:12px;border-top-color:var(--a500);border-right-color:var(--a400);
+  animation-duration:.85s;animation-direction:reverse}
+.loader-rings span:nth-child(3){inset:24px;border-top-color:var(--f700);border-left-color:var(--f600);
+  animation-duration:1.4s}
+.loader-rings .core{position:absolute;inset:0;display:grid;place-items:center;font-size:24px;
+  color:var(--f700);animation:pc 1.4s ease-in-out infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pc{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.loader-msg{font-family:var(--fd);font-size:16px;font-weight:700;color:var(--f800);margin-bottom:6px}
+.loader-sub{font-size:13px;color:var(--mut)}
+.loader-bar{height:6px;background:var(--m100);border-radius:99px;overflow:hidden;margin-top:18px}
+.loader-bar span{display:block;height:100%;width:35%;border-radius:99px;
+  background:linear-gradient(90deg,var(--f600),var(--a500));animation:slide 1.4s ease-in-out infinite}
+@keyframes slide{0%{margin-left:-35%}100%{margin-left:100%}}
+
+/* TOAST */
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(120px);
+  background:var(--f800);color:#fff;padding:14px 22px;border-radius:12px;font-size:14px;
+  font-weight:500;box-shadow:var(--sh-lg);z-index:10000;opacity:0;transition:.35s;
+  display:flex;align-items:center;gap:10px;max-width:90vw}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1}
+.toast.error{background:#b91c1c}
+.toast.success{background:var(--f700)}
+
+/* PREVIEW / ACK MODAL */
+.ack-overlay{position:fixed;inset:0;background:rgba(6,37,28,.75);backdrop-filter:blur(10px);
+  z-index:4000;display:flex;align-items:center;justify-content:center;padding:20px;
+  opacity:0;visibility:hidden;transition:.3s var(--ease);overflow-y:auto}
+.ack-overlay.open{opacity:1;visibility:visible}
+.ack-container{width:100%;max-width:210mm;margin:auto}
+.ack-slip{background:#fff;border-radius:8px;box-shadow:0 32px 100px rgba(0,0,0,.4);
+  padding:18mm 15mm;font-family:'Inter',Arial,sans-serif;color:#000;font-size:12px;line-height:1.5;
+  width:100%;max-width:210mm;min-height:260mm;position:relative}
+.ack-slip::before{content:'MANTOO COMPUTERS';position:absolute;top:45%;left:50%;
+  transform:translate(-50%,-50%) rotate(-30deg);font-size:80px;font-weight:900;
+  color:rgba(11,61,46,.04);white-space:nowrap;pointer-events:none;z-index:0;letter-spacing:6px}
+.ack-slip>*{position:relative;z-index:1}
+.ack-header{display:flex;align-items:center;justify-content:space-between;gap:16px;
+  border-bottom:2px solid #000;padding-bottom:12px;margin-bottom:18px}
+.ack-logo{display:flex;align-items:center;gap:12px}
+.ack-logo img{width:56px;height:56px;object-fit:contain;border-radius:8px}
+.ack-logo-text h1{font-size:18px;font-weight:800;margin:0;line-height:1.1;color:#0b3d2e}
+.ack-logo-text p{font-size:10px;margin:2px 0 0;color:#555;font-weight:600;letter-spacing:.8px;text-transform:uppercase}
+.ack-header-right{text-align:right;font-size:10px;color:#333;line-height:1.4}
+.ack-title{text-align:center;font-size:16px;font-weight:800;text-decoration:underline;
+  margin-bottom:14px;letter-spacing:1px;text-transform:uppercase}
+.ack-meta-row{display:flex;justify-content:space-between;gap:12px;margin-bottom:16px;font-size:11px}
+.ack-meta-row div{background:#f4faf7;padding:8px 12px;border-radius:6px;border:1px solid #d9e8e1;flex:1}
+.ack-meta-row small{display:block;font-size:9px;color:#666;text-transform:uppercase;letter-spacing:.5px;
+  font-weight:700;margin-bottom:2px}
+.ack-meta-row strong{font-size:12px;color:#0b3d2e;font-family:'Courier New',monospace}
+.ack-section-heading{font-size:12px;font-weight:800;text-transform:uppercase;background:#0b3d2e;
+  color:#fff;padding:5px 10px;border-radius:4px;margin-bottom:8px;letter-spacing:.5px}
+.ack-table{width:100%;border-collapse:collapse;font-size:11px;margin-bottom:16px}
+.ack-table td{padding:5px 8px;border-bottom:1px solid #e0e0e0;vertical-align:top}
+.ack-table td:first-child{font-weight:700;color:#333;width:40%;background:#fafafa}
+.ack-table td:last-child{color:#000;word-break:break-word}
+.ack-note{background:#fffbeb;border-left:3px solid #f59e0b;padding:8px 12px;font-size:10.5px;
+  color:#333;line-height:1.5;margin-bottom:16px}
+.ack-signature{display:flex;justify-content:space-between;margin-top:30px;font-size:11px}
+.ack-signature div{text-align:center;flex:1}
+.ack-signature .sig-line{border-top:1px solid #000;margin-bottom:4px;height:40px}
+.ack-footer{border-top:1px solid #ccc;padding-top:8px;margin-top:20px;font-size:9px;color:#666;
+  text-align:center;line-height:1.5}
+.ack-actions{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.ack-actions .btn{min-width:150px}
+
+/* DELETE CONFIRM MODAL */
+.del-overlay{position:fixed;inset:0;background:rgba(6,37,28,.75);backdrop-filter:blur(10px);
+  z-index:5000;display:flex;align-items:center;justify-content:center;padding:20px;
+  opacity:0;visibility:hidden;transition:.3s var(--ease);overflow-y:auto}
+.del-overlay.open{opacity:1;visibility:visible}
+.del-dialog{background:#fff;border-radius:22px;max-width:440px;width:100%;
+  box-shadow:0 32px 100px rgba(0,0,0,.4);
+  transform:translateY(20px) scale(.96);
+  transition:transform .4s var(--ease-o);overflow:hidden}
+.del-overlay.open .del-dialog{transform:translateY(0) scale(1)}
+.del-header{padding:22px 24px 12px;text-align:center}
+.del-icon{width:56px;height:56px;border-radius:16px;background:#fef2f2;color:var(--red);
+  display:flex;align-items:center;justify-content:center;font-size:24px;
+  margin:0 auto 14px;border:2px solid #fecaca}
+.del-header h3{font-family:var(--fd);font-size:18px;font-weight:800;color:var(--f800);
+  margin-bottom:6px;letter-spacing:-.3px}
+.del-header p{font-size:13px;color:var(--mut);line-height:1.55}
+.del-body{padding:8px 24px 20px}
+.del-appid{background:var(--m50);border:1px solid var(--line);border-radius:10px;
+  padding:10px 14px;font-family:'Courier New',monospace;font-weight:800;font-size:14px;
+  color:var(--f800);text-align:center;margin-bottom:14px}
+.del-field{display:flex;flex-direction:column;gap:6px}
+.del-field label{font-size:11.5px;font-weight:700;color:var(--inks);
+  text-transform:uppercase;letter-spacing:.5px;display:flex;align-items:center;gap:6px}
+.del-field label i{color:var(--a600);font-size:12px}
+.del-field label .req{color:var(--red)}
+.del-field input{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:11px;
+  font-size:15px;color:var(--ink);background:var(--bg);outline:none;
+  transition:.2s;font-family:inherit}
+.del-field input:focus{border-color:var(--f600);background:#fff;
+  box-shadow:0 0 0 4px rgba(26,122,88,.12)}
+.del-field input.invalid{border-color:var(--red);background:#fef2f2}
+.del-hint{font-size:12px;color:var(--mut);line-height:1.5;margin-top:10px;
+  background:var(--a50);border-left:3px solid var(--a500);
+  border-radius:6px;padding:9px 11px}
+.del-hint b{color:var(--a600)}
+.del-error{display:none;font-size:13px;color:var(--red);font-weight:600;
+  margin-top:12px;padding:10px 12px;background:#fef2f2;border:1px solid #fecaca;
+  border-radius:8px;line-height:1.5}
+.del-error.show{display:block}
+.del-actions{display:flex;gap:10px;padding:16px 24px 22px;flex-wrap:wrap}
+.del-actions .btn{flex:1;min-width:130px;padding:13px 18px;font-size:14px}
+
+/* FOOTER */
+footer{background:var(--f950);color:#c9e8da;padding:52px 0 30px;font-size:14px;margin-top:auto;position:relative}
+footer::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;
+  background:linear-gradient(90deg,transparent,var(--a500),transparent)}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.footer-brand{display:flex;align-items:center;gap:12px;font-weight:800;color:#fff;margin-bottom:14px}
+.footer-brand img{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.08);padding:4px}
+.footer-brand strong{font-family:var(--fd);font-size:16px}
+.footer-brand small{display:block;font-size:10px;letter-spacing:1.2px;color:#9fd4bd;font-weight:600;
+  margin-top:3px;text-transform:uppercase}
+.footer-col h5{font-family:var(--fd);color:#fff;font-size:13px;font-weight:800;margin-bottom:16px;
+  letter-spacing:.8px;text-transform:uppercase}
+.footer-col a{display:flex;align-items:flex-start;gap:9px;padding:6px 0;color:#c9e8da;font-size:14px}
+.footer-col a:hover{color:var(--a400)}
+.footer-col i{color:var(--a400);font-size:13px;margin-top:3px;width:16px;text-align:center;flex-shrink:0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.09);padding-top:24px;display:flex;
+  justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;font-size:13px;color:#9fd4bd}
+
+/* FLOAT */
+.float-btn{position:fixed;bottom:26px;width:58px;height:58px;border-radius:50%;display:flex;
+  align-items:center;justify-content:center;font-size:26px;color:#fff;z-index:90;transition:.3s var(--ease-s)}
+.float-btn:hover{transform:scale(1.1)}
+.float-whatsapp{right:24px;background:linear-gradient(135deg,#25d366,#128c7e);
+  box-shadow:0 8px 24px rgba(37,211,102,.4)}
+.float-robot{left:24px;background:linear-gradient(135deg,var(--f600),var(--f800));
+  box-shadow:0 8px 24px rgba(20,99,72,.35)}
+
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--a500);outline-offset:2px;border-radius:8px}
+
+/* RESPONSIVE */
+@media (max-width:1024px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:900px){
+  .nav-links{display:none}.hamburger{display:flex}.nav{min-height:68px}
+  .brand img{width:44px;height:44px}.brand-text strong{font-size:15px}.brand-text small{font-size:9px}
+}
+@media (max-width:680px){
+  .page-hero{padding:48px 0 86px}
+  .form-card-header{padding:24px 20px 4px}
+  .form-body{padding:20px;grid-template-columns:1fr;gap:14px}
+  .form-actions{flex-direction:column}.form-actions .btn{width:100%}
+  .track-card-header{padding:24px 20px 4px}
+  .track-body{padding:20px}
+  .app-grid{grid-template-columns:1fr;gap:12px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .ack-slip{padding:12mm 8mm;font-size:11px}
+  .ack-header{flex-direction:column;text-align:center;gap:10px}
+  .ack-header-right{text-align:center}
+  .ack-meta-row{flex-direction:column}
+  .ack-slip::before{font-size:40px}
+  .ack-signature{flex-direction:column;gap:20px}
+  .tabs-pill{width:100%;max-width:420px;display:flex}
+  .tab-btn{flex:1;padding:12px 14px;font-size:13px;justify-content:center}
+}
+@media (max-width:480px){
+  .wrap{width:94%}:root{--hh:64px}
+  .brand img{width:40px;height:40px}.brand-text strong{font-size:14px}
+  .form-card-icon{width:54px;height:54px;font-size:22px;border-radius:15px}
+  .form-card-header h2{font-size:19px}
+  .btn{padding:12px 18px;font-size:14px}
+  .mobile-menu-panel{width:100%;padding:78px 18px 28px}
+  .float-btn{width:52px;height:52px;font-size:22px}
+  .track-actions{flex-direction:column}
+  .del-actions{flex-direction:column}
+  .del-actions .btn{width:100%}
+}
+@media print{
+  body *{visibility:hidden !important}
+  .ack-overlay,.ack-overlay *{visibility:visible !important}
+  .ack-overlay{position:absolute !important;inset:0 !important;background:#fff !important;
+    padding:0 !important;display:block !important;opacity:1 !important;visibility:visible !important}
+  .ack-container{max-width:none !important;margin:0 !important}
+  .ack-slip{box-shadow:none !important;border-radius:0 !important;min-height:auto !important;
+    padding:12mm 12mm !important;width:100% !important}
+  .ack-actions{display:none !important}
+}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap nav">
+    <a class="brand" href="/index.html">
+      <img src="./src/logo.jpg" alt="MANTOO COMPUTERS" onerror="this.style.display='none'">
+      <span class="brand-text">
+        <strong>MANTOO <span class="accent">COMPUTERS</span></strong>
+        <small>CSC &amp; Digital Services</small>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="/index.html">Home</a>
+      <a href="/services.html">Services</a>
+      <a href="/products.html">Products</a>
+      <a href="/notices.html">Notices</a>
+      <a href="/contact.html">Support</a>
+      <a class="btn" href="tel:+918082042836"><i class="fas fa-phone"></i> Call us</a>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true">
+  <div class="mobile-menu-panel">
+    <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+    <a class="m-link" href="index.html"><span class="m-icon"><i class="fas fa-home"></i></span> Home</a>
+    <a class="m-link" href="/services.html"><span class="m-icon"><i class="fas fa-clipboard-list"></i></span> Services</a>
+    <a class="m-link" href="/products.html"><span class="m-icon"><i class="fas fa-box-open"></i></span> Products</a>
+    <a class="m-link" href="/notices.html"><span class="m-icon"><i class="fas fa-bell"></i></span> Notices</a>
+    <a class="m-link" href="/contact.html"><span class="m-icon"><i class="fas fa-map-marker-alt"></i></span> Support</a>
+    <a class="btn" href="tel:+918082042836"><i class="fas fa-phone"></i> Call +91 80820 42836</a>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <span class="eyebrow"><span class="dot"></span> Domicile Application</span>
+      <h1>Apply for <span class="accent">Domicile</span> Certificate</h1>
+      <p>Fill in your details, upload the required documents, preview your application, and share the PDF on WhatsApp. Track your status anytime.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="tabs-wrap">
+      <div class="tabs-pill" role="tablist">
+        <button class="tab-btn active" id="tabApply" role="tab" aria-selected="true">
+          <i class="fas fa-file-signature"></i> Apply for Domicile
+        </button>
+        <button class="tab-btn" id="tabTrack" role="tab" aria-selected="false">
+          <i class="fas fa-search-location"></i> Track Application
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap panel-wrap">
+
+    <!-- ================= APPLY ================= -->
+    <section class="panel active" id="panelApply">
+      <div class="form-card">
+        <div class="form-card-header">
+          <div class="form-card-icon"><i class="fas fa-file-signature"></i></div>
+          <h2>Domicile Application Form</h2>
+          <p>Fill your personal details and upload documents (documents are optional).</p>
+        </div>
+
+        <form class="form-body" id="applyForm" autocomplete="off">
+
+          <div class="sub-head"><i class="fas fa-user"></i> Personal Details</div>
+
+          <div class="file-group" style="grid-column:1/-1;">
+            <label><i class="fas fa-image"></i> Passport Size Photo <span class="req">*</span></label>
+            <div class="file-upload-box" id="photoBox">
+              <input type="file" id="photoInput" accept="image/*" required>
+              <button type="button" class="fu-remove" aria-label="Remove"><i class="fas fa-times"></i></button>
+              <div class="fu-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="fu-text" id="photoText">Click or drag to upload passport size photo</div>
+              <div class="fu-hint">JPG, JPEG, PNG only · Max 5 MB</div>
+              <img class="fu-preview" id="photoPreview" style="display:none;" alt="">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fullName"><i class="fas fa-user"></i> Full Name <span class="req">*</span></label>
+            <input type="text" id="fullName" class="form-control" placeholder="Your full name" required maxlength="80">
+          </div>
+          <div class="form-group">
+            <label for="fatherName"><i class="fas fa-user-tie"></i> Father's Name <span class="req">*</span></label>
+            <input type="text" id="fatherName" class="form-control" placeholder="Father's full name" required maxlength="80">
+          </div>
+          <div class="form-group">
+            <label for="motherName"><i class="fas fa-female"></i> Mother's Name <span class="req">*</span></label>
+            <input type="text" id="motherName" class="form-control" placeholder="Mother's full name" required maxlength="80">
+          </div>
+          <div class="form-group">
+            <label for="dob"><i class="fas fa-calendar-day"></i> Date of Birth <span class="req">*</span></label>
+            <input type="date" id="dob" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="gender"><i class="fas fa-venus-mars"></i> Gender <span class="req">*</span></label>
+            <select id="gender" class="form-control" required>
+              <option value="">Select gender</option>
+              <option>Male</option><option>Female</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="category"><i class="fas fa-tags"></i> Category <span class="req">*</span></label>
+            <select id="category" class="form-control" required>
+              <option value="">Select category</option>
+              <option>General</option><option>OBC</option><option>SC</option><option>ST</option><option>EWS</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="aadhaarNumber"><i class="fas fa-fingerprint"></i> Aadhaar Number <span class="req">*</span></label>
+            <input type="text" id="aadhaarNumber" class="form-control" inputmode="numeric" maxlength="12" placeholder="12-digit Aadhaar number" required>
+          </div>
+          <div class="form-group">
+            <label for="mobile"><i class="fas fa-phone-alt"></i> Mobile Number <span class="req">*</span></label>
+            <input type="tel" id="mobile" class="form-control" inputmode="numeric" maxlength="10" placeholder="10-digit mobile" required>
+          </div>
+          <div class="form-group">
+            <label for="email"><i class="fas fa-envelope"></i> Email <span style="color:var(--mut);font-weight:500;text-transform:none;">(optional)</span></label>
+            <input type="email" id="email" class="form-control" placeholder="your@email.com" maxlength="100">
+          </div>
+          <div class="form-group full">
+            <label for="address"><i class="fas fa-home"></i> Full Address <span class="req">*</span></label>
+            <textarea id="address" class="form-control" rows="2" placeholder="House / Street / Village / Mohalla" required maxlength="200"></textarea>
+          </div>
+          <div class="form-group">
+            <label for="district"><i class="fas fa-city"></i> District <span class="req">*</span></label>
+            <input type="text" id="district" class="form-control" placeholder="District" required maxlength="60">
+          </div>
+          <div class="form-group">
+            <label for="postOffice"><i class="fas fa-mail-bulk"></i> Post Office <span class="req">*</span></label>
+            <input type="text" id="postOffice" class="form-control" placeholder="Post office name" required maxlength="80">
+          </div>
+          <div class="form-group">
+            <label for="tehsil"><i class="fas fa-map"></i> Tehsil <span class="req">*</span></label>
+            <input type="text" id="tehsil" class="form-control" placeholder="Tehsil" required maxlength="60">
+          </div>
+          <div class="form-group">
+            <label for="pincode"><i class="fas fa-map-pin"></i> PIN Code <span class="req">*</span></label>
+            <input type="text" id="pincode" class="form-control" inputmode="numeric" maxlength="6" placeholder="6-digit PIN" required>
+          </div>
+
+          <div class="sub-head"><i class="fas fa-file-arrow-up"></i> Upload Documents <span style="font-weight:500;font-size:11px;color:var(--mut);text-transform:none;">(optional)</span></div>
+
+          <div class="file-group">
+            <label><i class="fas fa-id-card"></i> Aadhaar Card (Front)</label>
+            <div class="file-upload-box" id="aadhaarFrontBox">
+              <input type="file" id="aadhaarFrontInput" accept="*/*">
+              <button type="button" class="fu-remove" aria-label="Remove"><i class="fas fa-times"></i></button>
+              <div class="fu-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="fu-text" id="aadhaarFrontText">Click or drag to upload Aadhaar Front</div>
+              <div class="fu-hint">Any format · Max 5MB</div>
+              <img class="fu-preview" id="aadhaarFrontPreview" style="display:none;" alt="">
+            </div>
+          </div>
+          <div class="file-group">
+            <label><i class="fas fa-id-card"></i> Aadhaar Card (Back)</label>
+            <div class="file-upload-box" id="aadhaarBackBox">
+              <input type="file" id="aadhaarBackInput" accept="*/*">
+              <button type="button" class="fu-remove" aria-label="Remove"><i class="fas fa-times"></i></button>
+              <div class="fu-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="fu-text" id="aadhaarBackText">Click or drag to upload Aadhaar Back</div>
+              <div class="fu-hint">Any format · Max 5MB</div>
+              <img class="fu-preview" id="aadhaarBackPreview" style="display:none;" alt="">
+            </div>
+          </div>
+          <div class="file-group">
+            <label><i class="fas fa-id-card-alt"></i> Ration Card e-Ticket</label>
+            <div class="file-upload-box" id="rationBox">
+              <input type="file" id="rationInput" accept="*/*">
+              <button type="button" class="fu-remove" aria-label="Remove"><i class="fas fa-times"></i></button>
+              <div class="fu-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="fu-text" id="rationText">Click or drag to upload Ration Card e-Ticket</div>
+              <div class="fu-hint">Any format · Max 5MB</div>
+              <img class="fu-preview" id="rationPreview" style="display:none;" alt="">
+            </div>
+          </div>
+          <div class="file-group">
+            <label><i class="fas fa-graduation-cap"></i> Education Certificate</label>
+            <div class="file-upload-box" id="educationBox">
+              <input type="file" id="educationInput" accept="*/*">
+              <button type="button" class="fu-remove" aria-label="Remove"><i class="fas fa-times"></i></button>
+              <div class="fu-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+              <div class="fu-text" id="educationText">Click or drag to upload Education Certificate</div>
+              <div class="fu-hint">Any format · Max 5MB</div>
+              <img class="fu-preview" id="educationPreview" style="display:none;" alt="">
+            </div>
+          </div>
+
+          <div class="result" id="applyResult"></div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn amber" id="submitBtn">
+              <i class="fas fa-paper-plane"></i> Submit Application
+            </button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= TRACK ================= -->
+    <section class="panel" id="panelTrack">
+      <div class="track-card">
+        <div class="track-card-header">
+          <div class="track-card-icon"><i class="fas fa-search-location"></i></div>
+          <h2>Track Your Application</h2>
+          <p>Enter your Mobile Number or Application Number.</p>
+        </div>
+        <form class="track-body" id="trackForm" autocomplete="off">
+          <div class="form-group">
+            <label for="trackInput"><i class="fas fa-search"></i> Mobile Number or Application Number</label>
+            <input type="text" id="trackInput" class="form-control" placeholder="e.g. 9876543210 or DOM-260101-1234" maxlength="40">
+          </div>
+          <button type="submit" class="btn amber" id="trackBtn" style="padding:14px 22px;font-size:15px;">
+            <i class="fas fa-search"></i> Track Application
+          </button>
+          <div class="result" id="trackResult"></div>
+          <div class="track-results" id="trackResults"></div>
+        </form>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<!-- PREVIEW / ACK MODAL -->
+<div class="ack-overlay" id="ackOverlay" role="dialog" aria-modal="true">
+  <div class="ack-container">
+    <div class="ack-slip" id="ackSlip"></div>
+    <div class="ack-actions">
+      <button type="button" class="btn amber" id="ackPrintBtn"><i class="fas fa-print"></i> Print / Save PDF</button>
+      <button type="button" class="btn" id="ackWhatsAppBtn" style="background:linear-gradient(135deg,#25d366,#128c7e)">
+        <i class="fab fa-whatsapp"></i> Share on WhatsApp
+      </button>
+      <button type="button" class="btn outline" id="ackCloseBtn"><i class="fas fa-times"></i> Close</button>
+    </div>
+  </div>
+</div>
+
+<!-- DELETE CONFIRM MODAL -->
+<div class="del-overlay" id="delOverlay" role="dialog" aria-modal="true" aria-labelledby="delTitle">
+  <div class="del-dialog">
+    <div class="del-header">
+      <div class="del-icon"><i class="fas fa-trash-alt"></i></div>
+      <h3 id="delTitle">Delete Application?</h3>
+      <p>This action cannot be undone. To verify your identity, please enter the <b>Date of Birth</b> used in the application.</p>
+    </div>
+    <div class="del-body">
+      <div class="del-appid" id="delAppId">DOM-000000-0000</div>
+      <div class="del-field">
+        <label for="delDobInput"><i class="fas fa-calendar-day"></i> Date of Birth <span class="req">*</span></label>
+        <input type="date" id="delDobInput" class="form-control">
+      </div>
+      <div class="del-hint">
+        <b>Why we ask this:</b> Your DOB prevents anyone else from deleting your application — even if they know your phone number or application ID.
+      </div>
+      <div class="del-error" id="delError"></div>
+    </div>
+    <div class="del-actions">
+      <button type="button" class="btn outline" id="delCancelBtn"><i class="fas fa-times"></i> Cancel</button>
+      <button type="button" class="btn danger" id="delConfirmBtn"><i class="fas fa-trash-alt"></i> Delete</button>
+    </div>
+  </div>
+</div>
+
+<!-- LOADER -->
+<div class="loader-overlay" id="loaderOverlay">
+  <div class="loader-card">
+    <div class="loader-rings">
+      <span></span><span></span><span></span>
+      <div class="core"><i class="fas fa-gear"></i></div>
+    </div>
+    <div class="loader-msg" id="loaderMsg">Processing…</div>
+    <div class="loader-sub" id="loaderSub">Please wait</div>
+    <div class="loader-bar"><span></span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="./src/logo.jpg" alt="" onerror="this.style.display='none'">
+          <div><strong>MANTOO COMPUTERS</strong><small>CSC &amp; Digital Services</small></div>
+        </div>
+        <p style="color:#9fd4bd;font-size:14px;max-width:320px;line-height:1.7;">
+          Your trusted CSC &amp; digital services provider in Feeripora, Shopian, Jammu &amp; Kashmir.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <a href="/index.html"><i class="fas fa-home"></i> Home</a>
+        <a href="/services.html"><i class="fas fa-clipboard-list"></i> Services</a>
+        <a href="/products.html"><i class="fas fa-box-open"></i> Products</a>
+        <a href="/notices.html"><i class="fas fa-bell"></i> Notices</a>
+        <a href="/contact.html"><i class="fas fa-envelope"></i> Support</a>
+      </div>
+      <div class="footer-col">
+        <h5>Get in Touch</h5>
+        <a href="tel:+918082042836"><i class="fas fa-phone"></i> +91 80820 42836</a>
+        <a href="https://wa.me/918082042836" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp us</a>
+        <a href="mailto:cscfeeripora@gmail.com"><i class="fas fa-envelope"></i> cscfeeripora@gmail.com</a>
+        <a href="contact.html"><i class="fas fa-map-marker-alt"></i> Feeripora, Shopian</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> MANTOO COMPUTERS · All rights reserved.</span>
+      <span>Feeripora, Shopian · Jammu &amp; Kashmir – 192303</span>
+    </div>
+  </div>
+</footer>
+
+<a class="float-btn float-whatsapp" href="https://wa.me/918082042836" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+<a class="float-btn float-robot" href="/contact.html" aria-label="Assistant"><i class="fas fa-robot"></i></a>
+
+<script>
+(function(){
+'use strict';
+
+/* ================= CONFIG ================= */
+const API_URL = 'https://script.google.com/macros/s/AKfycbxPs86ezVw3CZ5D-5IMGxIyv3dU06Ia_Juza6bBOzmTbZR_jUsBOBydgXxxQGP7Hg8P/exec';
+const WHATSAPP_NUMBER = '918082042836';
+const MAX_FILE_SIZE = 5 * 1024 * 1024;
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* ================= HELPERS ================= */
+const $ = id => document.getElementById(id);
+const esc = s => String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+let toastTimer;
+function toast(msg, type){
+  const t = $('toast'); t.textContent = msg; t.className = 'toast show ' + (type||'');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(()=> t.classList.remove('show'), 3200);
+}
+
+let loaderStart = 0;
+function showLoader(msg, sub){
+  loaderStart = Date.now();
+  $('loaderMsg').textContent = msg || 'Processing…';
+  $('loaderSub').textContent = sub || 'Please wait';
+  $('loaderOverlay').classList.add('show');
+  document.body.style.overflow = 'hidden';
+}
+function hideLoader(){
+  const wait = Math.max(0, 450 - (Date.now() - loaderStart));
+  setTimeout(()=>{
+    $('loaderOverlay').classList.remove('show');
+    document.body.style.overflow = '';
+  }, wait);
+}
+
+function showResult(el, type, html){ el.className = 'result show ' + type; el.innerHTML = html; }
+
+function formatDate(str){
+  if (!str) return '—';
+  const s = String(str).trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(s)){
+    const d = new Date(s+'T00:00:00');
+    if (!isNaN(d)) return d.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+  }
+  return s;
+}
+function fmtDob(s){
+  if (!s) return '—';
+  const d = new Date(s+'T00:00:00');
+  if (isNaN(d)) return s;
+  return d.toLocaleDateString('en-GB',{day:'2-digit',month:'short',year:'numeric'});
+}
+
+/* ================= HEADER SCROLL ================= */
+const header = $('siteHeader');
+let ticking = false;
+addEventListener('scroll', ()=>{
+  if (!ticking){
+    requestAnimationFrame(()=>{ header.classList.toggle('scrolled', scrollY>8); ticking = false; });
+    ticking = true;
+  }
+}, {passive:true});
+
+/* ================= MOBILE MENU ================= */
+const hamburgerBtn = $('hamburgerBtn'), mobileMenu = $('mobileMenu'), mobileMenuClose = $('mobileMenuClose');
+function openMenu(){ hamburgerBtn.classList.add('active'); mobileMenu.classList.add('open'); document.body.style.overflow='hidden'; }
+function closeMenu(){ hamburgerBtn.classList.remove('active'); mobileMenu.classList.remove('open'); document.body.style.overflow=''; }
+hamburgerBtn.addEventListener('click', ()=> mobileMenu.classList.contains('open')?closeMenu():openMenu());
+mobileMenuClose.addEventListener('click', closeMenu);
+mobileMenu.addEventListener('click', e=>{ if (e.target===mobileMenu) closeMenu(); });
+addEventListener('keydown', e=>{ if (e.key==='Escape') closeMenu(); });
+
+/* ================= MAIN TABS ================= */
+const tabApply = $('tabApply'), tabTrack = $('tabTrack');
+const panelApply = $('panelApply'), panelTrack = $('panelTrack');
+
+function switchTab(tab){
+  if (tab === 'apply'){
+    panelApply.classList.add('active'); panelTrack.classList.remove('active');
+    tabApply.classList.add('active'); tabTrack.classList.remove('active');
+    tabApply.setAttribute('aria-selected','true'); tabTrack.setAttribute('aria-selected','false');
+  } else {
+    panelTrack.classList.add('active'); panelApply.classList.remove('active');
+    tabTrack.classList.add('active'); tabApply.classList.remove('active');
+    tabTrack.setAttribute('aria-selected','true'); tabApply.setAttribute('aria-selected','false');
+  }
+  const top = panelApply.getBoundingClientRect().top + scrollY - 100;
+  scrollTo({top: Math.max(0, top), behavior:'smooth'});
+}
+tabApply.addEventListener('click', ()=> switchTab('apply'));
+tabTrack.addEventListener('click', ()=> switchTab('track'));
+
+/* ================= FILE UPLOADS ================= */
+const uploads = {
+  photo:        {input:null,box:null,text:null,preview:null,remove:null,base64:'',mime:'',name:'',rawName:''},
+  aadhaarFront: {input:null,box:null,text:null,preview:null,remove:null,base64:'',mime:'',name:'',rawName:''},
+  aadhaarBack:  {input:null,box:null,text:null,preview:null,remove:null,base64:'',mime:'',name:'',rawName:''},
+  ration:       {input:null,box:null,text:null,preview:null,remove:null,base64:'',mime:'',name:'',rawName:''},
+  education:    {input:null,box:null,text:null,preview:null,remove:null,base64:'',mime:'',name:'',rawName:''}
+};
+const FIELD_MAP = {
+  photo:        {input:'photoInput',        box:'photoBox',        text:'photoText',        preview:'photoPreview'},
+  aadhaarFront: {input:'aadhaarFrontInput', box:'aadhaarFrontBox', text:'aadhaarFrontText', preview:'aadhaarFrontPreview'},
+  aadhaarBack:  {input:'aadhaarBackInput',  box:'aadhaarBackBox',  text:'aadhaarBackText',  preview:'aadhaarBackPreview'},
+  ration:       {input:'rationInput',       box:'rationBox',       text:'rationText',       preview:'rationPreview'},
+  education:    {input:'educationInput',    box:'educationBox',    text:'educationText',    preview:'educationPreview'}
+};
+const LABELS = {
+  photo:        'Click or drag to upload passport size photo',
+  aadhaarFront: 'Click or drag to upload Aadhaar Front',
+  aadhaarBack:  'Click or drag to upload Aadhaar Back',
+  ration:       'Click or drag to upload Ration Card e-Ticket',
+  education:    'Click or drag to upload Education Certificate'
+};
+
+function isImage(mime, name){
+  if (mime && mime.startsWith('image/')) return true;
+  return /\.(jpe?g|png|gif|webp|bmp)$/i.test(name||'');
+}
+function readFileAsDataURL(file){
+  return new Promise((resolve, reject)=>{
+    const r = new FileReader();
+    r.onload = e=> resolve(e.target.result);
+    r.onerror = ()=> reject(new Error('Could not read file'));
+    r.readAsDataURL(file);
+  });
+}
+
+async function handleFile(key, file){
+  const cfg = uploads[key];
+  if (!file) return;
+  if (file.size > MAX_FILE_SIZE){ toast('File too large — max 5 MB', 'error'); cfg.input.value=''; return; }
+  if (key === 'photo' && !isImage(file.type, file.name)){
+    toast('Passport photograph must be an image (JPG/PNG)', 'error');
+    cfg.input.value = '';
+    return;
+  }
+
+  try {
+    const dataUrl = await readFileAsDataURL(file);
+    cfg.base64 = dataUrl.split(',')[1];
+    cfg.mime = file.type || 'application/octet-stream';
+    cfg.name = file.name;
+    cfg.rawName = file.name;
+
+    cfg.box.classList.add('has-file');
+    cfg.text.textContent = cfg.rawName;
+    if (isImage(file.type, file.name)){
+      cfg.preview.src = dataUrl;
+      cfg.preview.style.display = '';
+    } else {
+      cfg.preview.style.display = 'none';
+    }
+  } catch (err){
+    toast('Upload failed: ' + err.message, 'error');
+    cfg.input.value = '';
+  }
+}
+
+function resetUpload(key){
+  const cfg = uploads[key];
+  cfg.base64=''; cfg.mime=''; cfg.name=''; cfg.rawName='';
+  if (cfg.input) cfg.input.value='';
+  cfg.box.classList.remove('has-file');
+  cfg.preview.style.display='none'; cfg.preview.src='';
+  cfg.text.textContent = LABELS[key] || 'Click or drag to upload';
+}
+
+Object.keys(FIELD_MAP).forEach(key=>{
+  const map = FIELD_MAP[key]; const cfg = uploads[key];
+  cfg.input = $(map.input); cfg.box = $(map.box); cfg.text = $(map.text); cfg.preview = $(map.preview);
+  cfg.remove = cfg.box.querySelector('.fu-remove');
+
+  cfg.input.addEventListener('change', e=>{
+    const f = e.target.files && e.target.files[0];
+    if (f) handleFile(key, f);
+  });
+  cfg.box.addEventListener('dragover', e=>{ e.preventDefault(); cfg.box.classList.add('dragover'); });
+  cfg.box.addEventListener('dragleave', ()=> cfg.box.classList.remove('dragover'));
+  cfg.box.addEventListener('drop', e=>{
+    e.preventDefault(); cfg.box.classList.remove('dragover');
+    const f = e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f) handleFile(key, f);
+  });
+  if (cfg.remove){
+    cfg.remove.addEventListener('click', e=>{ e.stopPropagation(); resetUpload(key); });
+  }
+});
+
+/* ================= SANITIZE ================= */
+$('aadhaarNumber').addEventListener('input', function(){ this.value = this.value.replace(/\D/g,'').slice(0,12); });
+$('mobile').addEventListener('input', function(){ this.value = this.value.replace(/\D/g,'').slice(0,10); });
+$('pincode').addEventListener('input', function(){ this.value = this.value.replace(/\D/g,'').slice(0,6); });
+
+/* ================= FORM VALIDATION ================= */
+function validateForm(){
+  const required = ['fullName','fatherName','motherName','dob','gender','category',
+                    'aadhaarNumber','mobile','postOffice',
+                    'address','district','tehsil','pincode'];
+  for (const id of required){
+    const el = $(id);
+    if (!el.value.trim()){ return { ok:false, field:id, msg:'Please fill all required fields.' }; }
+  }
+  const a = $('aadhaarNumber').value.replace(/\D/g,'');
+  if (a.length !== 12) return { ok:false, field:'aadhaarNumber', msg:'Aadhaar number must be 12 digits.' };
+  const m = $('mobile').value.replace(/\D/g,'');
+  if (m.length !== 10) return { ok:false, field:'mobile', msg:'Mobile number must be 10 digits.' };
+  const p = $('pincode').value.replace(/\D/g,'');
+  if (p.length !== 6) return { ok:false, field:'pincode', msg:'PIN code must be 6 digits.' };
+  const email = $('email').value.trim();
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { ok:false, field:'email', msg:'Please enter a valid email.' };
+  if (!uploads.photo.base64) return { ok:false, field:'photoInput', msg:'Please upload your passport size photo.' };
+  return { ok:true };
+}
+
+function collectFormData(){
+  return {
+    fullName:      $('fullName').value.trim(),
+    fatherName:    $('fatherName').value.trim(),
+    motherName:    $('motherName').value.trim(),
+    dob:           $('dob').value.trim(),
+    gender:        $('gender').value.trim(),
+    category:      $('category').value.trim(),
+    aadhaarNumber: $('aadhaarNumber').value.replace(/\D/g,''),
+    mobile:        $('mobile').value.replace(/\D/g,''),
+    email:         $('email').value.trim(),
+    address:       $('address').value.trim(),
+    district:      $('district').value.trim(),
+    postOffice:    $('postOffice').value.trim(),
+    tehsil:        $('tehsil').value.trim(),
+    pincode:       $('pincode').value.replace(/\D/g,'')
+  };
+}
+
+/* ================= SUBMIT ================= */
+const applyForm = $('applyForm'), applyResult = $('applyResult'), submitBtn = $('submitBtn');
+
+applyForm.addEventListener('submit', async e=>{
+  e.preventDefault();
+
+  const v = validateForm();
+  if (!v.ok){
+    showResult(applyResult, 'error', '<i class="fas fa-circle-exclamation"></i> ' + esc(v.msg));
+    $(v.field).focus();
+    return;
+  }
+
+  const data = collectFormData();
+  const fd = new URLSearchParams();
+  fd.append('action','apply');
+  fd.append('fullName',       data.fullName);
+  fd.append('fatherName',     data.fatherName);
+  fd.append('motherName',     data.motherName);
+  fd.append('dob',            data.dob);
+  fd.append('gender',         data.gender);
+  fd.append('category',       data.category);
+  fd.append('aadhaar_number', data.aadhaarNumber);
+  fd.append('mobile',         data.mobile);
+  fd.append('email',          data.email);
+  fd.append('address',        data.address);
+  fd.append('district',       data.district);
+  fd.append('post_office',    data.postOffice);
+  fd.append('tehsil',         data.tehsil);
+  fd.append('pincode',        data.pincode);
+
+  if (uploads.photo.base64){
+    fd.append('photo_base64', uploads.photo.base64);
+    fd.append('photo_mime',   uploads.photo.mime);
+    fd.append('photo_name',   uploads.photo.rawName);
+  }
+  if (uploads.aadhaarFront.base64){
+    fd.append('aadhaarFront_base64', uploads.aadhaarFront.base64);
+    fd.append('aadhaarFront_mime',   uploads.aadhaarFront.mime);
+    fd.append('aadhaarFront_name',   uploads.aadhaarFront.rawName);
+  }
+  if (uploads.aadhaarBack.base64){
+    fd.append('aadhaarBack_base64', uploads.aadhaarBack.base64);
+    fd.append('aadhaarBack_mime',   uploads.aadhaarBack.mime);
+    fd.append('aadhaarBack_name',   uploads.aadhaarBack.rawName);
+  }
+  if (uploads.ration.base64){
+    fd.append('ration_base64', uploads.ration.base64);
+    fd.append('ration_mime',   uploads.ration.mime);
+    fd.append('ration_name',   uploads.ration.rawName);
+  }
+  if (uploads.education.base64){
+    fd.append('education_base64', uploads.education.base64);
+    fd.append('education_mime',   uploads.education.mime);
+    fd.append('education_name',   uploads.education.rawName);
+  }
+
+  submitBtn.disabled = true;
+  submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting…';
+  showResult(applyResult, 'loading', '<i class="fas fa-spinner fa-spin"></i> Saving your application…');
+  showLoader('Saving your application…', 'Please wait a moment');
+
+  try {
+    const res = await fetch(API_URL, {
+      method:'POST',
+      headers:{'Content-Type':'application/x-www-form-urlencoded'},
+      body: fd.toString()
+    });
+    const resp = await res.json();
+    hideLoader();
+
+    if (resp.ok){
+      showResult(applyResult, 'success', '<i class="fas fa-circle-check"></i> Application submitted successfully! Your acknowledgement preview is opening…');
+      generateApplicationPreview({
+        applicationId: resp.applicationId || resp.application_number || ('DOM-' + Date.now()),
+        submittedAt:   resp.submittedAt || resp.applied_date || new Date().toISOString(),
+        status:        'Submitted'
+      }, data, 'submitted');
+      setTimeout(()=> $('ackOverlay').scrollIntoView({behavior:'smooth', block:'start'}), 400);
+    } else if (resp.error === 'DUPLICATE'){
+      const existingId = resp.existingApplicationId || '';
+      const existingStatus = resp.existingStatus || '';
+      let msg = 'An application already exists for this Aadhaar number.';
+      if (existingId) msg += ' Application ID: <b>' + esc(existingId) + '</b>.';
+      if (existingStatus) msg += ' Current status: <b>' + esc(existingStatus) + '</b>.';
+      msg += '<br><br>You can track this application, or delete it if it has not been delivered yet.';
+      showResult(applyResult, 'error', '<i class="fas fa-circle-exclamation"></i> ' + msg);
+
+      const trackInput = $('trackInput');
+      if (trackInput && existingId){
+        trackInput.value = existingId;
+      }
+    } else {
+      showResult(applyResult, 'error', '<i class="fas fa-circle-xmark"></i> ' + esc(resp.error || resp.message || 'Submission failed.'));
+    }
+  } catch (err){
+    hideLoader();
+    console.error('SUBMIT ERROR:', err);
+    showResult(applyResult, 'error', '<i class="fas fa-triangle-exclamation"></i> Could not reach the server. ' + esc(err.message||''));
+  } finally {
+    submitBtn.disabled = false;
+    submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Application';
+  }
+});
+
+/* ================= ACKNOWLEDGEMENT / PREVIEW ================= */
+const ackOverlay = $('ackOverlay'), ackSlip = $('ackSlip');
+const ackPrintBtn = $('ackPrintBtn'), ackCloseBtn = $('ackCloseBtn'), ackWhatsAppBtn = $('ackWhatsAppBtn');
+
+let currentPreviewData = null;
+
+function generateApplicationPreview(meta, data, mode){
+  currentPreviewData = { meta, data, mode };
+  const fmt = formatDate(meta.submittedAt);
+
+  ackSlip.innerHTML =
+    '<div class="ack-header">' +
+      '<div class="ack-logo">' +
+        '<img src="./src/logo.jpg" alt="" onerror="this.style.display=\'none\'">' +
+        '<div class="ack-logo-text"><h1>MANTOO COMPUTERS</h1><p>CSC &amp; Digital Services</p></div>' +
+      '</div>' +
+      '<div class="ack-header-right">Feeripora, Shopian<br>Jammu &amp; Kashmir – 192303<br>📞 +91 80820 42836</div>' +
+    '</div>' +
+    '<div class="ack-title">Domicile Certificate Application ' + (mode==='submitted'?'Acknowledgement':'Details') + '</div>' +
+    '<div class="ack-meta-row">' +
+      '<div><small>Application ID</small><strong>'+esc(meta.applicationId)+'</strong></div>' +
+      '<div><small>Submitted On</small><strong>'+esc(fmt)+'</strong></div>' +
+      '<div><small>Status</small><strong>'+esc(meta.status||'Submitted')+'</strong></div>' +
+    '</div>' +
+    '<div class="ack-section-heading">Personal Details</div>' +
+    '<table class="ack-table">' +
+      '<tr><td>Full Name</td><td>'+esc(data.fullName)+'</td></tr>' +
+      '<tr><td>Father\'s Name</td><td>'+esc(data.fatherName)+'</td></tr>' +
+      '<tr><td>Mother\'s Name</td><td>'+esc(data.motherName)+'</td></tr>' +
+      '<tr><td>Date of Birth</td><td>'+esc(fmtDob(data.dob))+'</td></tr>' +
+      '<tr><td>Gender</td><td>'+esc(data.gender)+'</td></tr>' +
+      '<tr><td>Category</td><td>'+esc(data.category)+'</td></tr>' +
+      '<tr><td>Aadhaar Number</td><td>'+esc(data.aadhaarNumber)+'</td></tr>' +
+      '<tr><td>Mobile Number</td><td>'+esc(data.mobile)+'</td></tr>' +
+      (data.email ? '<tr><td>Email</td><td>'+esc(data.email)+'</td></tr>' : '') +
+    '</table>' +
+    '<div class="ack-section-heading">Address Details</div>' +
+    '<table class="ack-table">' +
+      '<tr><td>Address</td><td>'+esc(data.address)+'</td></tr>' +
+      '<tr><td>District</td><td>'+esc(data.district)+'</td></tr>' +
+      '<tr><td>Post Office</td><td>'+esc(data.postOffice)+'</td></tr>' +
+      '<tr><td>Tehsil</td><td>'+esc(data.tehsil)+'</td></tr>' +
+      '<tr><td>PIN Code</td><td>'+esc(data.pincode)+'</td></tr>' +
+    '</table>' +
+    (meta.remarks ? '<div class="ack-note"><strong>Remarks:</strong> '+esc(meta.remarks)+'</div>' : '') +
+    '<div class="ack-note"><strong>Important:</strong> Please print or save this application as PDF and share it on WhatsApp <strong>+91 80820 42836</strong> to complete your application. Keep this acknowledgement safe.</div>' +
+    '<div class="ack-signature">' +
+      '<div><div class="sig-line"></div>Applicant\'s Signature</div>' +
+      '<div><div class="sig-line"></div>Authorised Signatory<br>MANTOO COMPUTERS</div>' +
+    '</div>' +
+    '<div class="ack-footer">This is a computer-generated document. No physical signature is required.<br>Generated on '+esc(new Date().toLocaleString('en-GB'))+'</div>';
+
+  ackOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+ackPrintBtn.addEventListener('click', ()=> window.print());
+
+ackWhatsAppBtn.addEventListener('click', ()=>{
+  if (!currentPreviewData) return;
+  const d = currentPreviewData.data;
+  const appId = currentPreviewData.meta.applicationId;
+  const msg = encodeURIComponent(
+    'Hello MANTOO COMPUTERS, I have submitted my Domicile application. ' +
+    'Application ID: ' + appId + '. ' +
+    'Name: ' + d.fullName + '. ' +
+    'I am sharing my application PDF here.'
+  );
+  window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + msg, '_blank');
+});
+
+ackCloseBtn.addEventListener('click', ()=>{
+  ackOverlay.classList.remove('open');
+  document.body.style.overflow = '';
+  if (currentPreviewData && currentPreviewData.mode === 'submitted'){
+    applyForm.reset();
+    Object.keys(uploads).forEach(resetUpload);
+    applyResult.className = 'result'; applyResult.innerHTML = '';
+  }
+  currentPreviewData = null;
+});
+ackOverlay.addEventListener('click', e=>{
+  if (e.target === ackOverlay){
+    ackOverlay.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+});
+
+/* ================= TRACK ================= */
+const trackForm = $('trackForm'), trackBtn = $('trackBtn'),
+      trackResult = $('trackResult'), trackResults = $('trackResults');
+
+window._trackApps = [];
+
+trackForm.addEventListener('submit', async e=>{
+  e.preventDefault();
+  trackResult.className='result'; trackResult.innerHTML='';
+  trackResults.classList.remove('show'); trackResults.innerHTML='';
+  window._trackApps = [];
+
+  const q = $('trackInput').value.trim();
+  if (!q){ showResult(trackResult,'error','<i class="fas fa-circle-exclamation"></i> Please enter your mobile number or application ID.'); return; }
+
+  const isMobile = /^\d{10}$/.test(q);
+  const isAppId  = /^DOM-\d{6}-\d{4}$/i.test(q) || /^MAN-\d{4}-\d{4}$/i.test(q);
+  if (!isMobile && !isAppId){
+    showResult(trackResult,'error','<i class="fas fa-circle-exclamation"></i> Enter a valid 10-digit mobile number or Application ID (e.g. DOM-260101-1234).');
+    return;
+  }
+
+  trackBtn.disabled = true;
+  trackBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Searching…';
+  showLoader('Finding your application…', 'Checking our records');
+  showResult(trackResult,'loading','<i class="fas fa-spinner fa-spin"></i> Looking up your application…');
+
+  try {
+    let url = API_URL + '?action=track';
+    if (isMobile) url += '&mobile=' + encodeURIComponent(q);
+    else          url += '&applicationId=' + encodeURIComponent(q) + '&application_number=' + encodeURIComponent(q);
+
+    const res = await fetch(url, { method:'GET', cache:'no-store' });
+    const data = await res.json();
+    hideLoader();
+    trackResult.className = 'result';
+
+    const apps = data.applications || (data.application ? [data.application] : []);
+    if (data.ok && apps.length > 0){
+      trackResults.classList.add('show');
+      apps.forEach(app=>{
+        trackResults.insertAdjacentHTML('beforeend', renderAppCard(app));
+      });
+      const top = trackResults.getBoundingClientRect().top + scrollY - 100;
+      setTimeout(()=> scrollTo({top, behavior:'smooth'}), 100);
+    } else {
+      trackResults.classList.add('show');
+      trackResults.innerHTML = '<div class="empty-state"><i class="fas fa-inbox"></i><h3>No application found</h3><p>We couldn\'t find any application with the details you provided. Please check and try again.</p></div>';
+    }
+  } catch (err){
+    hideLoader();
+    console.error('TRACK ERROR:', err);
+    showResult(trackResult,'error','<i class="fas fa-triangle-exclamation"></i> Could not reach the server. ' + esc(err.message||''));
+  } finally {
+    trackBtn.disabled = false;
+    trackBtn.innerHTML = '<i class="fas fa-search"></i> Track Application';
+  }
+});
+
+function statusClass(status){
+  const s = (status||'').toLowerCase();
+  if (s.indexOf('deliver')!==-1 || s.indexOf('done')!==-1 || s.indexOf('complete')!==-1 || s.indexOf('approv')!==-1) return 'status-done';
+  if (s.indexOf('ready')!==-1) return 'status-ready';
+  if (s.indexOf('progress')!==-1 || s.indexOf('process')!==-1 || s.indexOf('review')!==-1) return 'status-progress';
+  return 'status-received';
+}
+
+function isLockedStatus(status){
+  const s = (status || '').toLowerCase();
+  return s.indexOf('deliver') !== -1 ||
+         s.indexOf('approv') !== -1 ||
+         s.indexOf('complete') !== -1 ||
+         s.indexOf('done') !== -1;
+}
+
+function renderAppCard(app){
+  const status = (app.status || 'Submitted').trim();
+  const remarks = (app.remarks || '').trim();
+  const hasRemarks = remarks.length > 0;
+  const statusLC = status.toLowerCase();
+  const isDelivered = statusLC.indexOf('deliver')!==-1 ||
+                      statusLC.indexOf('done')!==-1 ||
+                      statusLC.indexOf('complete')!==-1 ||
+                      statusLC.indexOf('approv')!==-1;
+  const downloadUrl = app.downloadUrl || app.certificateUrl || app.download_url || '';
+  const locked = isLockedStatus(status);
+
+  const downloadHtml = (isDelivered && downloadUrl)
+    ? '<div class="download-cta show"><a class="btn-download-domicile" href="'+esc(downloadUrl)+'" target="_blank" rel="noopener"><i class="fas fa-download"></i> Download Your Domicile Certificate</a></div>'
+    : (isDelivered && !downloadUrl
+        ? '<div class="download-cta show" style="text-align:center;font-size:12.5px;color:var(--mut);font-weight:600;">Certificate is ready — please contact us on WhatsApp to receive your download link.</div>'
+        : '');
+
+  const idx = window._trackApps.push(app) - 1;
+
+  const deleteBtn = locked ? '' :
+    '<button type="button" class="btn danger" data-delete-app="'+idx+'"><i class="fas fa-trash-alt"></i> Delete Application</button>';
+
+  return '<div class="app-card" data-app-index="'+idx+'">' +
+    '<div class="app-card-head">' +
+      '<span class="app-id-badge">'+esc(app.applicationId || app.application_number || '—')+'</span>' +
+      '<span class="app-status-pill '+statusClass(status)+'"><i class="fas fa-circle"></i> '+esc(status)+'</span>' +
+    '</div>' +
+    '<div class="app-card-body">' +
+      '<div class="app-grid">' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-user"></i></div>' +
+          '<div class="app-detail-text"><small>Name</small><strong>'+esc(app.fullName || app.name || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-calendar-plus"></i></div>' +
+          '<div class="app-detail-text"><small>Submitted On</small><strong>'+esc(formatDate(app.submittedAt || app.applied_date))+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-phone-alt"></i></div>' +
+          '<div class="app-detail-text"><small>Mobile</small><strong>'+esc(app.mobile || app.mobile_number || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-fingerprint"></i></div>' +
+          '<div class="app-detail-text"><small>Aadhaar</small><strong>'+esc(app.aadhaarNumber || app.aadhaar_number || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-city"></i></div>' +
+          '<div class="app-detail-text"><small>District</small><strong>'+esc(app.district || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-mail-bulk"></i></div>' +
+          '<div class="app-detail-text"><small>Post Office</small><strong>'+esc(app.postOffice || app.post_office || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-map"></i></div>' +
+          '<div class="app-detail-text"><small>Tehsil</small><strong>'+esc(app.tehsil || '—')+'</strong></div></div>' +
+        '<div class="app-detail"><div class="d-icon"><i class="fas fa-flag"></i></div>' +
+          '<div class="app-detail-text"><small>Status</small><strong>'+esc(status)+'</strong></div></div>' +
+      '</div>' +
+      '<div class="app-remarks '+(hasRemarks?'':'empty')+'">' +
+        '<div class="r-icon"><i class="fas fa-comment-dots"></i></div>' +
+        '<div class="app-remarks-text"><small>Remarks</small><p>'+(hasRemarks?esc(remarks):'No remarks yet — we will update soon.')+'</p></div>' +
+      '</div>' +
+      '<div class="track-actions">' +
+        '<button type="button" class="btn amber" data-print-app="'+idx+'"><i class="fas fa-print"></i> Print Application</button>' +
+        deleteBtn +
+      '</div>' +
+      downloadHtml +
+    '</div>' +
+  '</div>';
+}
+
+/* ================= DELETE FLOW ================= */
+const delOverlay = $('delOverlay');
+const delAppId = $('delAppId');
+const delDobInput = $('delDobInput');
+const delError = $('delError');
+const delCancelBtn = $('delCancelBtn');
+const delConfirmBtn = $('delConfirmBtn');
+
+let pendingDelete = null;
+
+function openDeleteModal(app, idx, deleteBtn){
+  pendingDelete = { app, idx, deleteBtn };
+  delAppId.textContent = app.applicationId || app.application_number || '—';
+  delDobInput.value = '';
+  delDobInput.classList.remove('invalid');
+  delError.classList.remove('show');
+  delError.textContent = '';
+  delConfirmBtn.disabled = false;
+  delConfirmBtn.innerHTML = '<i class="fas fa-trash-alt"></i> Delete';
+
+  delOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  setTimeout(()=> delDobInput.focus(), 300);
+}
+
+function closeDeleteModal(){
+  delOverlay.classList.remove('open');
+  if (!ackOverlay.classList.contains('open')){
+    document.body.style.overflow = '';
+  }
+  pendingDelete = null;
+}
+
+function showDelError(msg){
+  delError.textContent = msg;
+  delError.classList.add('show');
+}
+
+delCancelBtn.addEventListener('click', closeDeleteModal);
+delOverlay.addEventListener('click', e=>{
+  if (e.target === delOverlay) closeDeleteModal();
+});
+document.addEventListener('keydown', e=>{
+  if (e.key === 'Escape' && delOverlay.classList.contains('open')) closeDeleteModal();
+});
+
+delConfirmBtn.addEventListener('click', async ()=>{
+  if (!pendingDelete) return;
+
+  const dob = delDobInput.value.trim();
+  if (!dob){
+    delDobInput.classList.add('invalid');
+    showDelError('Please enter the Date of Birth.');
+    delDobInput.focus();
+    return;
+  }
+  delDobInput.classList.remove('invalid');
+  delError.classList.remove('show');
+
+  const app = pendingDelete.app;
+  const idx = pendingDelete.idx;
+  const deleteBtn = pendingDelete.deleteBtn;
+  const appId = app.applicationId || app.application_number || '';
+
+  delConfirmBtn.disabled = true;
+  delConfirmBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Deleting…';
+  showLoader('Deleting application…', 'Verifying your details');
+
+  try {
+    const url = API_URL +
+      '?action=delete' +
+      '&applicationId=' + encodeURIComponent(appId) +
+      '&dob=' + encodeURIComponent(dob);
+
+    const res = await fetch(url, { method:'GET', cache:'no-store' });
+    const data = await res.json();
+    hideLoader();
+
+    if (data.ok){
+      closeDeleteModal();
+      window._trackApps.splice(idx, 1);
+      const card = deleteBtn ? deleteBtn.closest('.app-card') : null;
+      if (card) card.remove();
+
+      if (trackResults.querySelectorAll('.app-card').length === 0){
+        trackResults.classList.remove('show');
+        trackResults.innerHTML = '';
+        showResult(trackResult, 'success',
+          '<i class="fas fa-circle-check"></i> Application deleted. You can now submit a new application with the same Aadhaar number.');
+      }
+      toast('Application deleted.', 'success');
+    } else if (data.error === 'DOB_MISMATCH'){
+      hideLoader();
+      delDobInput.classList.add('invalid');
+      showDelError(data.message || 'The Date of Birth does not match. Delete cancelled.');
+      delDobInput.focus();
+    } else if (data.error === 'LOCKED'){
+      hideLoader();
+      showDelError(data.message || 'This application cannot be deleted.');
+    } else {
+      hideLoader();
+      showDelError(data.message || data.error || 'Could not delete the application.');
+    }
+  } catch (err){
+    hideLoader();
+    console.error('DELETE ERROR:', err);
+    showDelError('Could not reach the server. ' + (err.message || ''));
+  } finally {
+    delConfirmBtn.disabled = false;
+    delConfirmBtn.innerHTML = '<i class="fas fa-trash-alt"></i> Delete';
+  }
+});
+
+/* ================= TRACK CARD ACTIONS ================= */
+trackResults.addEventListener('click', e=>{
+  const delBtn = e.target.closest('[data-delete-app]');
+  if (delBtn){
+    const idx = Number(delBtn.getAttribute('data-delete-app'));
+    const app = window._trackApps[idx];
+    if (!app) return;
+    openDeleteModal(app, idx, delBtn);
+    return;
+  }
+
+  const btn = e.target.closest('[data-print-app]');
+  if (!btn) return;
+  const idx = Number(btn.getAttribute('data-print-app'));
+  const app = window._trackApps[idx];
+  if (!app) return;
+
+  const data = {
+    fullName:      app.fullName || app.name || '',
+    fatherName:    app.fatherName || '',
+    motherName:    app.motherName || '',
+    dob:           app.dob || '',
+    gender:        app.gender || '',
+    category:      app.category || '',
+    aadhaarNumber: app.aadhaarNumber || app.aadhaar_number || '',
+    mobile:        app.mobile || app.mobile_number || '',
+    email:         app.email || '',
+    address:       app.address || '',
+    district:      app.district || '',
+    postOffice:    app.postOffice || app.post_office || '',
+    tehsil:        app.tehsil || '',
+    pincode:       app.pincode || ''
+  };
+  generateApplicationPreview({
+    applicationId: app.applicationId || app.application_number || '—',
+    submittedAt:   app.submittedAt || app.applied_date || '',
+    status:        app.status || 'Submitted',
+    remarks:       app.remarks || ''
+  }, data, 'track');
+});
+
+})();
+</script>
+</body>
+</html>

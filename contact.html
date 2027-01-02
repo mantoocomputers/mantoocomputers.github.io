@@ -1,0 +1,1965 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact MANTOO COMPUTERS — Submit a support ticket, track status, or reach us directly. Feeripora, Shopian, Jammu & Kashmir.">
+    <meta name="theme-color" content="#0b3d2e">
+    <title>Contact &amp; Support | MANTOO COMPUTERS</title>
+    <link rel="icon" href="/src/favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --forest-950: #06251c;
+            --forest-900: #0b3d2e;
+            --forest-800: #0f4d3a;
+            --forest-700: #146348;
+            --forest-600: #1a7a58;
+            --mint-100: #e3f5ec;
+            --mint-50: #f0faf5;
+            --amber-500: #f59e0b;
+            --amber-600: #d97706;
+            --amber-400: #fbbf24;
+            --amber-50: #fffbeb;
+            --ink: #10231c;
+            --ink-soft: #3d5a4f;
+            --muted: #5f7a6f;
+            --line: #d9e8e1;
+            --line-soft: #e9f2ee;
+            --bg: #f4faf7;
+            --white: #ffffff;
+            --red: #dc2626;
+            --green: #16a34a;
+            --blue: #2563eb;
+            --shadow-xs: 0 1px 2px rgba(6, 37, 28, .04);
+            --shadow-sm: 0 2px 10px rgba(6, 37, 28, .05);
+            --shadow-md: 0 10px 30px rgba(6, 37, 28, .09);
+            --shadow-lg: 0 24px 60px rgba(6, 37, 28, .14);
+            --shadow-xl: 0 32px 100px rgba(6, 37, 28, .25);
+            --r: 16px;
+            --r-lg: 24px;
+            --r-xl: 32px;
+            --ease: cubic-bezier(.4, 0, .2, 1);
+            --ease-out: cubic-bezier(.16, 1, .3, 1);
+            --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+            --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+            --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            --header-h: 76px;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--ink);
+            background: var(--bg);
+            line-height: 1.65;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button,
+        input,
+        textarea {
+            font-family: inherit;
+        }
+
+        .wrap {
+            width: min(1160px, 92%);
+            margin: 0 auto;
+        }
+
+        /* HEADER */
+        header.site-header {
+            background: rgba(255, 255, 255, .92);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(217, 232, 225, .8);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            transition: box-shadow .35s var(--ease), background .35s var(--ease);
+        }
+
+        header.site-header.scrolled {
+            background: rgba(255, 255, 255, .98);
+            box-shadow: 0 8px 32px rgba(6, 37, 28, .1);
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            min-height: var(--header-h);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        .brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--mint-50), var(--mint-100));
+            padding: 4px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 10px rgba(11, 61, 46, .12);
+            transition: transform .4s var(--ease-spring);
+        }
+
+        .brand:hover img {
+            transform: rotate(-5deg) scale(1.06);
+        }
+
+        .brand-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.15;
+        }
+
+        .brand-text strong {
+            font-family: var(--font-display);
+            font-size: 16.5px;
+            font-weight: 800;
+            color: var(--forest-800);
+        }
+
+        .brand-text strong .accent {
+            color: var(--amber-600);
+        }
+
+        .brand-text small {
+            font-size: 9.5px;
+            letter-spacing: 1.4px;
+            color: var(--muted);
+            font-weight: 700;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 2px;
+            font-size: 14px;
+            font-weight: 600;
+            background: var(--mint-50);
+            padding: 5px;
+            border-radius: 100px;
+            border: 1px solid var(--line-soft);
+        }
+
+        .nav-links a {
+            padding: 9px 15px;
+            border-radius: 100px;
+            color: var(--ink-soft);
+            transition: color .25s, background .25s, box-shadow .25s;
+            white-space: nowrap;
+        }
+
+        .nav-links a:hover {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links a[aria-current="page"] {
+            color: var(--forest-700);
+            background: var(--white);
+            box-shadow: 0 2px 8px rgba(6, 37, 28, .08);
+        }
+
+        .nav-links .btn {
+            margin-left: 8px;
+            padding: 10px 20px;
+            font-size: 14px;
+            border-radius: 100px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 13px 22px;
+            border-radius: 12px;
+            font-weight: 700;
+            font-family: var(--font-display);
+            background: var(--forest-600);
+            color: var(--white);
+            border: 0;
+            cursor: pointer;
+            transition: background .2s, transform .2s var(--ease-spring), box-shadow .25s var(--ease);
+            font-size: 15px;
+            line-height: 1.2;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            background: var(--forest-700);
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .28);
+            transform: translateY(-2px);
+        }
+
+        .btn:active {
+            transform: translateY(0) scale(.985);
+        }
+
+        .btn:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .btn i {
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+
+        .btn.amber {
+            background: linear-gradient(135deg, var(--amber-500), var(--amber-600));
+            color: #fff;
+            box-shadow: 0 6px 20px rgba(245, 158, 11, .25);
+        }
+
+        .btn.amber:hover {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            box-shadow: 0 10px 30px rgba(245, 158, 11, .35);
+        }
+
+        .btn.outline {
+            background: transparent;
+            color: var(--ink);
+            border: 1.5px solid var(--line);
+        }
+
+        .btn.outline:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+            box-shadow: none;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 5px;
+            width: 46px;
+            height: 46px;
+            border: 1px solid var(--line-soft);
+            background: var(--mint-50);
+            cursor: pointer;
+            border-radius: 13px;
+            transition: background .2s;
+            flex-shrink: 0;
+        }
+
+        .hamburger:hover {
+            background: var(--mint-100);
+        }
+
+        .hamburger span {
+            display: block;
+            width: 20px;
+            height: 2.5px;
+            background: var(--forest-800);
+            border-radius: 2px;
+            transition: transform .4s var(--ease-spring), opacity .25s var(--ease);
+            transform-origin: center;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(7.5px) rotate(45deg);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+            transform: scaleX(0);
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-7.5px) rotate(-45deg);
+        }
+
+        /* MOBILE MENU */
+        .mobile-menu {
+            position: fixed;
+            inset: 0;
+            background: rgba(6, 37, 28, .55);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            z-index: 999;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity .4s var(--ease), visibility .4s var(--ease);
+            overflow: hidden;
+        }
+
+        .mobile-menu.open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .mobile-menu-panel {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: min(340px, 88%);
+            height: 100%;
+            max-height: 100dvh;
+            background: var(--white);
+            padding: 86px 22px 36px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            transform: translateX(100%);
+            transition: transform .45s var(--ease-out);
+            box-shadow: -16px 0 50px rgba(0, 0, 0, .2);
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch;
+            overscroll-behavior: contain;
+        }
+
+        .mobile-menu.open .mobile-menu-panel {
+            transform: translateX(0);
+        }
+
+        .mobile-menu-close {
+            position: absolute;
+            top: 22px;
+            right: 22px;
+            width: 44px;
+            height: 44px;
+            border-radius: 13px;
+            border: none;
+            background: var(--mint-50);
+            color: var(--forest-800);
+            font-size: 19px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background .2s, transform .35s var(--ease-spring);
+        }
+
+        .mobile-menu-close:hover {
+            background: var(--mint-100);
+            transform: rotate(90deg);
+        }
+
+        .mobile-menu-panel a.m-link {
+            display: flex;
+            align-items: center;
+            gap: 13px;
+            padding: 14px;
+            border-radius: 13px;
+            font-size: 15.5px;
+            font-weight: 600;
+            color: var(--forest-800);
+            transition: background .2s, color .2s, transform .25s var(--ease);
+        }
+
+        .mobile-menu-panel a.m-link:hover {
+            background: var(--mint-50);
+            color: var(--forest-700);
+            transform: translateX(4px);
+        }
+
+        .mobile-menu-panel a.m-link .m-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 11px;
+            background: var(--mint-100);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+            font-size: 16px;
+            color: var(--forest-700);
+        }
+
+        .mobile-menu-panel .btn {
+            margin-top: 14px;
+            padding: 15px 20px;
+            font-size: 15.5px;
+            justify-content: center;
+        }
+
+        /* PAGE HERO */
+        .page-hero {
+            background: linear-gradient(135deg, var(--forest-950) 0%, var(--forest-800) 45%, var(--forest-600) 100%);
+            color: #fff;
+            padding: 72px 0 80px;
+            position: relative;
+            overflow: hidden;
+            isolation: isolate;
+            text-align: center;
+        }
+
+        .page-hero::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(255, 255, 255, .025) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 255, 255, .025) 1px, transparent 1px);
+            background-size: 48px 48px;
+            mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            -webkit-mask-image: radial-gradient(ellipse 90% 70% at 50% 40%, #000 40%, transparent 100%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .page-hero::after {
+            content: '';
+            position: absolute;
+            bottom: -55%;
+            right: -10%;
+            width: 560px;
+            height: 560px;
+            background: radial-gradient(circle, rgba(245, 158, 11, .14), transparent 66%);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+            font-size: 11.5px;
+            font-weight: 700;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            color: var(--amber-400);
+            margin-bottom: 14px;
+            background: rgba(245, 158, 11, .1);
+            padding: 7px 15px;
+            border-radius: 100px;
+            border: 1px solid rgba(245, 158, 11, .25);
+        }
+
+        .eyebrow .dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: var(--amber-400);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+
+            0%,
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+
+            50% {
+                opacity: .6;
+                transform: scale(1.3);
+            }
+        }
+
+        .page-hero h1 {
+            font-family: var(--font-display);
+            font-size: clamp(32px, 5vw, 50px);
+            font-weight: 800;
+            line-height: 1.08;
+            letter-spacing: -1.8px;
+            margin-bottom: 14px;
+        }
+
+        .page-hero h1 .accent {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .page-hero p {
+            color: #d6ebe0;
+            font-size: clamp(15px, 1.8vw, 17px);
+            line-height: 1.7;
+            max-width: 580px;
+            margin: 0 auto;
+        }
+
+        /* TABS */
+        .tabs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin-bottom: 28px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            padding: 13px 28px;
+            border-radius: 100px;
+            border: 1.5px solid var(--line);
+            background: var(--white);
+            color: var(--ink-soft);
+            font-family: var(--font-display);
+            font-weight: 800;
+            font-size: 14px;
+            cursor: pointer;
+            transition: all .25s var(--ease);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            white-space: nowrap;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .tab-btn:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+            transform: translateY(-2px);
+        }
+
+        .tab-btn.active {
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            color: #fff;
+            border-color: transparent;
+            box-shadow: 0 8px 22px rgba(20, 99, 72, .3);
+        }
+
+        .tab-btn i {
+            font-size: 13px;
+        }
+
+        /* FORM CARD */
+        .form-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--r-xl);
+            box-shadow: var(--shadow-xl);
+            max-width: 680px;
+            margin: 0 auto;
+            overflow: hidden;
+            transition: box-shadow .3s;
+        }
+
+        .form-card-header {
+            padding: 32px 32px 4px;
+            text-align: center;
+        }
+
+        .form-card-icon {
+            width: 68px;
+            height: 68px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 27px;
+            margin: 0 auto 16px;
+            box-shadow: 0 14px 32px rgba(20, 99, 72, .32);
+        }
+
+        .form-card-header h2 {
+            font-family: var(--font-display);
+            font-size: 23px;
+            font-weight: 800;
+            color: var(--forest-800);
+            letter-spacing: -.4px;
+            margin-bottom: 6px;
+        }
+
+        .form-card-header p {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        .form-body {
+            padding: 26px 32px 34px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full {
+            grid-column: 1 / -1;
+        }
+
+        .form-group label {
+            font-size: 11.5px;
+            font-weight: 700;
+            color: var(--ink-soft);
+            text-transform: uppercase;
+            letter-spacing: .5px;
+            margin-bottom: 7px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .form-group label i {
+            color: var(--amber-600);
+            font-size: 12px;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1.5px solid var(--line);
+            border-radius: 12px;
+            font-size: 15px;
+            color: var(--ink);
+            background: var(--bg);
+            transition: border-color .2s, box-shadow .2s, background .2s;
+            outline: none;
+        }
+
+        .form-control::placeholder {
+            color: #9bb3a9;
+        }
+
+        .form-control:focus {
+            border-color: var(--forest-600);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(26, 122, 88, .12);
+        }
+
+        textarea.form-control {
+            min-height: 120px;
+            resize: vertical;
+            line-height: 1.6;
+        }
+
+        .btn-submit {
+            grid-column: 1 / -1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 15px 22px;
+            border-radius: 14px;
+            border: 0;
+            cursor: pointer;
+            font-family: var(--font-display);
+            font-size: 15.5px;
+            font-weight: 800;
+            color: #fff;
+            background: linear-gradient(135deg, var(--amber-500), var(--amber-600));
+            box-shadow: 0 8px 24px rgba(245, 158, 11, .28);
+            transition: transform .2s var(--ease-spring), box-shadow .25s var(--ease), background .2s;
+            margin-top: 4px;
+        }
+
+        .btn-submit:hover {
+            background: linear-gradient(135deg, var(--amber-400), var(--amber-500));
+            box-shadow: 0 12px 36px rgba(245, 158, 11, .4);
+            transform: translateY(-3px);
+        }
+
+        .btn-submit:active {
+            transform: translateY(0) scale(.985);
+        }
+
+        .btn-submit:disabled {
+            opacity: .6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        .btn-submit i {
+            font-size: 14px;
+        }
+
+        /* FORGOT LINK */
+        .forgot-row {
+            grid-column: 1 / -1;
+            text-align: center;
+            margin-top: 4px;
+        }
+
+        .forgot-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 13px;
+            font-weight: 700;
+            color: var(--forest-700);
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            padding: 6px 12px;
+            border-radius: 100px;
+            transition: background .2s, color .2s;
+            font-family: inherit;
+        }
+
+        .forgot-link:hover {
+            background: var(--mint-50);
+            color: var(--amber-600);
+        }
+
+        .forgot-link i {
+            font-size: 12px;
+        }
+
+        /* RESULT */
+        .result {
+            display: none;
+            padding: 16px 18px;
+            border-radius: 14px;
+            font-size: 14px;
+            line-height: 1.6;
+            font-weight: 600;
+        }
+
+        .result.show {
+            display: block;
+            animation: fadeIn .3s ease;
+        }
+
+        .result.success {
+            background: #dcfce7;
+            color: #15803d;
+            border: 1px solid #bbf7d0;
+        }
+
+        .result.error {
+            background: #fef2f2;
+            color: var(--red);
+            border: 1px solid #fecaca;
+        }
+
+        .result.loading {
+            background: var(--amber-50);
+            color: var(--amber-600);
+            border: 1px solid #fde68a;
+        }
+
+        .ticket-box {
+            margin-top: 12px;
+            background: var(--white);
+            border: 1.5px dashed var(--forest-600);
+            border-radius: 14px;
+            padding: 16px;
+            font-family: 'Courier New', monospace;
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--forest-800);
+            text-align: center;
+            letter-spacing: .5px;
+            word-break: break-all;
+        }
+
+        .ticket-box small {
+            display: block;
+            font-family: var(--font-body);
+            font-size: 10.5px;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: .6px;
+            margin-bottom: 4px;
+        }
+
+        .copy-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin-top: 10px;
+            padding: 9px 18px;
+            border-radius: 100px;
+            border: 1.5px solid var(--line);
+            background: var(--white);
+            color: var(--ink-soft);
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 12.5px;
+            cursor: pointer;
+            transition: all .2s;
+        }
+
+        .copy-btn:hover {
+            border-color: var(--forest-600);
+            color: var(--forest-700);
+            background: var(--mint-50);
+        }
+
+        /* TICKET CARDS (track + find results) */
+        .ticket-card {
+            background: var(--white);
+            border: 1.5px solid var(--line);
+            border-radius: 16px;
+            padding: 18px 20px;
+            margin-top: 12px;
+            transition: border-color .25s, box-shadow .25s;
+        }
+
+        .ticket-card:hover {
+            border-color: var(--forest-600);
+            box-shadow: 0 8px 20px rgba(20, 99, 72, .08);
+        }
+
+        .ticket-card-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            margin-bottom: 12px;
+            flex-wrap: wrap;
+        }
+
+        .ticket-id-badge {
+            font-family: 'Courier New', monospace;
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--forest-800);
+            background: var(--mint-50);
+            border: 1.5px dashed var(--forest-600);
+            padding: 7px 14px;
+            border-radius: 10px;
+            letter-spacing: .4px;
+        }
+
+        .ticket-date {
+            font-size: 11.5px;
+            color: var(--muted);
+            font-weight: 600;
+        }
+
+        .track-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13.5px;
+        }
+
+        .track-table tr {
+            border-bottom: 1px solid var(--line-soft);
+        }
+
+        .track-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .track-table td {
+            padding: 9px 4px;
+            vertical-align: top;
+            line-height: 1.6;
+        }
+
+        .track-table td:first-child {
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: .4px;
+            font-size: 10.5px;
+            width: 100px;
+            padding-top: 11px;
+        }
+
+        .track-table td:last-child {
+            color: var(--ink);
+            font-weight: 600;
+            word-break: break-word;
+        }
+
+        .remarks-box {
+            background: var(--amber-50);
+            border: 1px solid #fde68a;
+            border-radius: 10px;
+            padding: 9px 13px;
+            color: var(--amber-600);
+            font-weight: 700;
+            display: inline-block;
+            font-size: 13px;
+        }
+
+        .remarks-box.empty {
+            background: var(--mint-50);
+            border-color: #bbf7d0;
+            color: var(--forest-700);
+            font-weight: 600;
+        }
+
+        .ticket-count {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            font-size: 12.5px;
+            font-weight: 800;
+            color: var(--forest-700);
+            background: var(--mint-100);
+            padding: 6px 14px;
+            border-radius: 100px;
+            margin-bottom: 14px;
+        }
+
+        .ticket-count i {
+            color: var(--amber-600);
+            font-size: 12px;
+        }
+
+        /* TWO-STEP FOR FIND */
+        .find-step {
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .find-radio-group {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .find-radio {
+            flex: 1;
+            min-width: 120px;
+            position: relative;
+        }
+
+        .find-radio input {
+            position: absolute;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .find-radio label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 12px 16px;
+            border-radius: 12px;
+            border: 1.5px solid var(--line);
+            background: var(--bg);
+            color: var(--ink-soft);
+            font-family: var(--font-display);
+            font-weight: 700;
+            font-size: 13.5px;
+            cursor: pointer;
+            transition: all .2s;
+            text-align: center;
+            margin: 0;
+        }
+
+        .find-radio label i {
+            font-size: 13px;
+            color: var(--amber-600);
+        }
+
+        .find-radio input:checked+label {
+            border-color: var(--forest-600);
+            background: var(--mint-50);
+            color: var(--forest-700);
+            box-shadow: 0 0 0 3px rgba(26, 122, 88, .1);
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-6px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* QUICK CONTACT */
+        .quick-contact {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 32px;
+        }
+
+        .qc-card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            border-radius: var(--r-lg);
+            padding: 22px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            transition: transform .3s var(--ease-out), box-shadow .3s;
+            box-shadow: var(--shadow-xs);
+        }
+
+        .qc-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .qc-icon {
+            width: 46px;
+            height: 46px;
+            border-radius: 13px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 19px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+
+        .qc-icon.phone {
+            background: linear-gradient(135deg, #10b981, #059669);
+        }
+
+        .qc-icon.whatsapp {
+            background: linear-gradient(135deg, #25d366, #128c7e);
+        }
+
+        .qc-icon.email {
+            background: linear-gradient(135deg, #3b82f6, #2563eb);
+        }
+
+        .qc-text h4 {
+            font-family: var(--font-display);
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--forest-800);
+            margin-bottom: 2px;
+        }
+
+        .qc-text span {
+            font-size: 13px;
+            color: var(--muted);
+            font-weight: 600;
+            word-break: break-word;
+        }
+
+        /* FOOTER */
+        footer {
+            background: var(--forest-950);
+            color: #c9e8da;
+            padding: 52px 0 30px;
+            font-size: 14px;
+            margin-top: auto;
+            position: relative;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, var(--amber-500), transparent);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr 1fr;
+            gap: 40px;
+            margin-bottom: 32px;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 14px;
+        }
+
+        .footer-brand img {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, .08);
+            padding: 4px;
+        }
+
+        .footer-brand strong {
+            font-family: var(--font-display);
+            font-size: 16px;
+        }
+
+        .footer-brand small {
+            display: block;
+            font-size: 10px;
+            letter-spacing: 1.2px;
+            color: #9fd4bd;
+            font-weight: 600;
+            margin-top: 3px;
+            text-transform: uppercase;
+        }
+
+        .footer-col h5 {
+            font-family: var(--font-display);
+            color: #fff;
+            font-size: 13px;
+            font-weight: 800;
+            margin-bottom: 16px;
+            letter-spacing: .8px;
+            text-transform: uppercase;
+        }
+
+        .footer-col a,
+        .footer-col p {
+            display: flex;
+            align-items: flex-start;
+            gap: 9px;
+            padding: 6px 0;
+            color: #c9e8da;
+            transition: color .2s, transform .25s var(--ease);
+            font-size: 14px;
+        }
+
+        .footer-col a:hover {
+            color: var(--amber-400);
+            transform: translateX(4px);
+        }
+
+        .footer-col i {
+            color: var(--amber-400);
+            font-size: 13px;
+            margin-top: 3px;
+            width: 16px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, .09);
+            padding-top: 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 14px;
+            font-size: 13px;
+            color: #9fd4bd;
+        }
+
+        /* FLOATING */
+        .float-btn {
+            position: fixed;
+            bottom: 26px;
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            color: #fff;
+            z-index: 90;
+            transition: transform .3s var(--ease-spring), box-shadow .3s;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+        }
+
+        .float-whatsapp {
+            right: 24px;
+            background: linear-gradient(135deg, #25d366, #128c7e);
+            box-shadow: 0 8px 24px rgba(37, 211, 102, .4);
+        }
+
+        .float-robot {
+            left: 24px;
+            background: linear-gradient(135deg, var(--forest-600), var(--forest-800));
+            box-shadow: 0 8px 24px rgba(20, 99, 72, .35);
+            position: relative;
+        }
+
+        .float-robot::before {
+            content: '';
+            position: absolute;
+            inset: -4px;
+            border-radius: 50%;
+            border: 2px solid rgba(245, 158, 11, .5);
+            animation: robotRing 2.4s ease-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes robotRing {
+            0% {
+                transform: scale(1);
+                opacity: .7;
+            }
+
+            100% {
+                transform: scale(1.5);
+                opacity: 0;
+            }
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid var(--amber-500);
+            outline-offset: 2px;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 1024px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav {
+                min-height: 68px;
+            }
+
+            .brand img {
+                width: 44px;
+                height: 44px;
+            }
+
+            .brand-text strong {
+                font-size: 15px;
+            }
+
+            .brand-text small {
+                font-size: 9px;
+            }
+        }
+
+        @media (max-width: 680px) {
+            .page-hero {
+                padding: 48px 0 52px;
+            }
+
+            .form-card-header {
+                padding: 24px 20px 4px;
+            }
+
+            .form-body {
+                padding: 20px;
+                grid-template-columns: 1fr;
+                gap: 14px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 26px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .tab-btn {
+                padding: 11px 18px;
+                font-size: 13px;
+            }
+
+            .quick-contact {
+                grid-template-columns: 1fr;
+            }
+
+            .find-radio-group {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .wrap {
+                width: 94%;
+            }
+
+            .brand img {
+                width: 40px;
+                height: 40px;
+            }
+
+            .brand-text strong {
+                font-size: 14px;
+            }
+
+            .form-card-icon {
+                width: 56px;
+                height: 56px;
+                font-size: 23px;
+                border-radius: 16px;
+            }
+
+            .form-card-header h2 {
+                font-size: 19px;
+            }
+
+            .btn-submit {
+                font-size: 14.5px;
+                padding: 14px 18px;
+            }
+
+            .float-btn {
+                width: 52px;
+                height: 52px;
+                font-size: 22px;
+            }
+
+            .track-table td:first-child {
+                width: 82px;
+                font-size: 10px;
+            }
+
+            .ticket-id-badge {
+                font-size: 13px;
+                padding: 6px 11px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+                animation-duration: .01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: .01ms !important;
+                scroll-behavior: auto !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header" id="siteHeader">
+        <div class="wrap nav">
+            <a class="brand" href="index.html" aria-label="MANTOO COMPUTERS home">
+                <img src="./src/logo.jpg" alt="MANTOO COMPUTERS logo" onerror="this.style.display='none'">
+                <span class="brand-text">
+                    <strong>MANTOO <span class="accent">COMPUTERS</span></strong>
+                    <small>CSC &amp; Digital Services</small>
+                </span>
+            </a>
+
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="products.html">Products</a>
+                <a href="notices.html">Notices</a>
+                <a href="advertisements.html">Advertisements</a>
+                <a href="contact.html" aria-current="page">Contact</a>
+                <a class="btn" href="tel:+918082042836">
+                    <i class="fas fa-phone"></i> Call us
+                </a>
+            </nav>
+
+            <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+        <div class="mobile-menu-panel">
+            <button class="mobile-menu-close" id="mobileMenuClose" aria-label="Close menu">✕</button>
+            <a class="m-link" href="index.html"><span class="m-icon"><i class="fas fa-home"></i></span> Home</a>
+            <a class="m-link" href="services.html"><span class="m-icon"><i class="fas fa-clipboard-list"></i></span> Services</a>
+            <a class="m-link" href="products.html"><span class="m-icon"><i class="fas fa-box-open"></i></span> Products</a>
+            <a class="m-link" href="notices.html"><span class="m-icon"><i class="fas fa-bell"></i></span> Notices</a>
+            <a class="m-link" href="advertisements.html"><span class="m-icon"><i class="fas fa-bullhorn"></i></span> Advertisements</a>
+            <a class="m-link" href="contact.html"><span class="m-icon"><i class="fas fa-map-marker-alt"></i></span> Contact</a>
+            <a class="btn" href="tel:+918082042836"><i class="fas fa-phone"></i> Call +91 80820 42836</a>
+        </div>
+    </div>
+
+    <main>
+
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="wrap">
+                <span class="eyebrow">
+                    <span class="dot"></span>
+                    Contact &amp; Support
+                </span>
+                <h1>We're here to <span class="accent">help</span></h1>
+                <p>Submit a support ticket, track its status, or recover your Ticket ID — we're happy to help with all your CSC and digital service needs.</p>
+            </div>
+        </section>
+
+        <!-- SUPPORT SECTION -->
+        <section style="padding: 44px 0 84px;">
+            <div class="wrap">
+
+                <!-- TABS -->
+                <div class="tabs">
+                    <button type="button" class="tab-btn active" id="tabSubmit" data-tab="submit">
+                        <i class="fas fa-paper-plane"></i> Submit Ticket
+                    </button>
+                    <button type="button" class="tab-btn" id="tabTrack" data-tab="track">
+                        <i class="fas fa-search"></i> Track Ticket
+                    </button>
+                </div>
+
+                <!-- ============================================================
+                     SUBMIT PANEL
+                     ============================================================ -->
+                <div class="form-card" id="submitPanel">
+                    <div class="form-card-header">
+                        <div class="form-card-icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h2>Submit Your Request</h2>
+                        <p>Fill all fields correctly. You'll get a Ticket ID to track status.</p>
+                    </div>
+
+                    <form class="form-body" id="ticketForm" autocomplete="off">
+                        <div class="form-group full">
+                            <label for="full_name"><i class="fas fa-user-circle"></i> Full Name</label>
+                            <input type="text" id="full_name" name="full_name" class="form-control" placeholder="Enter your full name" required maxlength="80">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="whatsapp"><i class="fas fa-phone-alt"></i> WhatsApp Number</label>
+                            <input type="tel" id="whatsapp" name="whatsapp" class="form-control" inputmode="numeric" maxlength="14" placeholder="10-digit mobile" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email"><i class="fas fa-envelope"></i> Email Address</label>
+                            <input type="email" id="email" name="email" class="form-control" placeholder="your@email.com" required maxlength="100">
+                        </div>
+
+                        <div class="form-group full">
+                            <label for="message"><i class="fas fa-edit"></i> Your Problem or Suggestion</label>
+                            <textarea id="message" name="message" class="form-control" rows="5" placeholder="Write your problem, issue, or suggestion here..." required maxlength="1000"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <i class="fas fa-paper-plane"></i> Submit Ticket
+                        </button>
+
+                        <div class="result" id="submitResult" style="grid-column:1/-1;"></div>
+                    </form>
+                </div>
+
+                <!-- ============================================================
+                     TRACK PANEL
+                     ============================================================ -->
+                <div class="form-card" id="trackPanel" style="display:none;">
+                    <div class="form-card-header">
+                        <div class="form-card-icon">
+                            <i class="fas fa-search-location"></i>
+                        </div>
+                        <h2>Track Your Ticket</h2>
+                        <p>Enter your Ticket ID to see the current status and remarks.</p>
+                    </div>
+
+                    <form class="form-body" id="trackForm" autocomplete="off" style="grid-template-columns: 1fr;">
+                        <div class="form-group full">
+                            <label for="ticket_id"><i class="fas fa-ticket-alt"></i> Ticket ID</label>
+                            <input type="text" id="ticket_id" name="ticket_id" class="form-control" placeholder="e.g. MC-261228-1234" required maxlength="30">
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="trackBtn">
+                            <i class="fas fa-search"></i> Track Ticket
+                        </button>
+
+                        <div class="forgot-row">
+                            <button type="button" class="forgot-link" id="forgotLink">
+                                <i class="fas fa-question-circle"></i> Forgot your Ticket ID? Find it here
+                            </button>
+                        </div>
+
+                        <div class="result" id="trackResult" style="grid-column:1/-1;"></div>
+                    </form>
+                </div>
+
+                <!-- ============================================================
+                     FIND PANEL (forgot ticket ID)
+                     ============================================================ -->
+                <div class="form-card" id="findPanel" style="display:none;">
+                    <div class="form-card-header">
+                        <div class="form-card-icon" style="background: linear-gradient(135deg, var(--amber-500), var(--amber-600));">
+                            <i class="fas fa-life-ring"></i>
+                        </div>
+                        <h2>Find Your Ticket ID</h2>
+                        <p>Enter the email or WhatsApp number you used when submitting. All your tickets will appear below.</p>
+                    </div>
+
+                    <form class="form-body" id="findForm" autocomplete="off" style="grid-template-columns: 1fr;">
+                        <div class="find-step">
+                            <div class="find-radio-group">
+                                <div class="find-radio">
+                                    <input type="radio" name="find_by" id="findEmail" value="email" checked>
+                                    <label for="findEmail"><i class="fas fa-envelope"></i> By Email</label>
+                                </div>
+                                <div class="find-radio">
+                                    <input type="radio" name="find_by" id="findWhatsapp" value="whatsapp">
+                                    <label for="findWhatsapp"><i class="fas fa-phone-alt"></i> By WhatsApp</label>
+                                </div>
+                            </div>
+
+                            <div class="form-group full" id="findEmailGroup">
+                                <label for="find_email"><i class="fas fa-envelope"></i> Email Address</label>
+                                <input type="email" id="find_email" name="find_email" class="form-control" placeholder="your@email.com" maxlength="100">
+                            </div>
+
+                            <div class="form-group full" id="findWhatsappGroup" style="display:none;">
+                                <label for="find_whatsapp"><i class="fas fa-phone-alt"></i> WhatsApp Number</label>
+                                <input type="tel" id="find_whatsapp" name="find_whatsapp" class="form-control" inputmode="numeric" maxlength="14" placeholder="10-digit mobile">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="findBtn">
+                            <i class="fas fa-search"></i> Find My Tickets
+                        </button>
+
+                        <div class="forgot-row">
+                            <button type="button" class="forgot-link" id="backToTrack">
+                                <i class="fas fa-arrow-left"></i> Back to Track by Ticket ID
+                            </button>
+                        </div>
+
+                        <div class="result" id="findResult" style="grid-column:1/-1;"></div>
+                    </form>
+                </div>
+
+                <!-- QUICK CONTACT -->
+                <div class="quick-contact">
+                    <a class="qc-card" href="tel:+918082042836">
+                        <div class="qc-icon phone"><i class="fas fa-phone-alt"></i></div>
+                        <div class="qc-text">
+                            <h4>Call Us</h4>
+                            <span>+91 80820 42836</span>
+                        </div>
+                    </a>
+                    <a class="qc-card" href="https://wa.me/918082042836" target="_blank" rel="noopener">
+                        <div class="qc-icon whatsapp"><i class="fab fa-whatsapp"></i></div>
+                        <div class="qc-text">
+                            <h4>WhatsApp</h4>
+                            <span>+91 80820 42836</span>
+                        </div>
+                    </a>
+                    <a class="qc-card" href="mailto:cscfeeripora@gmail.com">
+                        <div class="qc-icon email"><i class="fas fa-envelope"></i></div>
+                        <div class="qc-text">
+                            <h4>Email</h4>
+                            <span>cscfeeripora@gmail.com</span>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="wrap">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <img src="./src/logo.jpg" alt="" onerror="this.style.display='none'">
+                        <div>
+                            <strong>MANTOO COMPUTERS</strong>
+                            <small>CSC &amp; Digital Services</small>
+                        </div>
+                    </div>
+                    <p style="color:#9fd4bd; font-size:14px; max-width:320px; line-height:1.7;">
+                        Your trusted CSC &amp; digital services provider in Feeripora, Shopian, Jammu &amp; Kashmir.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Quick Links</h5>
+                    <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                    <a href="services.html"><i class="fas fa-clipboard-list"></i> Services</a>
+                    <a href="products.html"><i class="fas fa-box-open"></i> Products</a>
+                    <a href="notices.html"><i class="fas fa-bell"></i> Notices</a>
+                    <a href="advertisements.html"><i class="fas fa-bullhorn"></i> Advertisements</a>
+                    <a href="contact.html"><i class="fas fa-envelope"></i> Contact</a>
+                </div>
+
+                <div class="footer-col">
+                    <h5>Get in Touch</h5>
+                    <a href="tel:+918082042836"><i class="fas fa-phone"></i> +91 80820 42836</a>
+                    <a href="https://wa.me/918082042836" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> WhatsApp us</a>
+                    <a href="mailto:cscfeeripora@gmail.com"><i class="fas fa-envelope"></i> cscfeeripora@gmail.com</a>
+                    <a href="contact.html"><i class="fas fa-map-marker-alt"></i> Feeripora, Shopian</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>© <span id="year"></span> MANTOO COMPUTERS · All rights reserved.</span>
+                <span>Feeripora, Shopian · Jammu &amp; Kashmir – 192303</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING -->
+    <a class="float-btn float-whatsapp" href="https://wa.me/918082042836" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a class="float-btn float-robot" href="contact.html" aria-label="Chat with our assistant">
+        <i class="fas fa-robot"></i>
+    </a>
+
+    <script>
+        (function() {
+            'use strict';
+
+            // ============================================================
+            // GOOGLE APPS SCRIPT WEB APP URL
+            // ============================================================
+            const API_URL = 'https://script.google.com/macros/s/AKfycbx7ASuqPj6fGydznFDou3YVO-ZiJkhuqGMxR69J_hUH3B-v2s8LpQPtah9nyAeT39KCTw/exec';
+
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            /* HEADER SCROLL */
+            const header = document.getElementById('siteHeader');
+            let ticking = false;
+            function onScroll() {
+                if (!ticking) {
+                    window.requestAnimationFrame(function() {
+                        header.classList.toggle('scrolled', window.scrollY > 8);
+                        ticking = false;
+                    });
+                    ticking = true;
+                }
+            }
+            window.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+
+            /* MOBILE MENU */
+            const hamburgerBtn = document.getElementById('hamburgerBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileMenuClose = document.getElementById('mobileMenuClose');
+            const body = document.body;
+
+            function openMenu() {
+                hamburgerBtn.classList.add('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'true');
+                mobileMenu.classList.add('open');
+                body.style.overflow = 'hidden';
+            }
+            function closeMenu() {
+                hamburgerBtn.classList.remove('active');
+                hamburgerBtn.setAttribute('aria-expanded', 'false');
+                mobileMenu.classList.remove('open');
+                body.style.overflow = '';
+            }
+            hamburgerBtn.addEventListener('click', function() {
+                mobileMenu.classList.contains('open') ? closeMenu() : openMenu();
+            });
+            mobileMenuClose.addEventListener('click', closeMenu);
+            mobileMenu.addEventListener('click', function(e) {
+                if (e.target === mobileMenu) closeMenu();
+            });
+            mobileMenu.querySelectorAll('a').forEach(function(link) {
+                link.addEventListener('click', closeMenu);
+            });
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && mobileMenu.classList.contains('open')) closeMenu();
+            });
+
+            /* PANELS */
+            const tabSubmit = document.getElementById('tabSubmit');
+            const tabTrack = document.getElementById('tabTrack');
+            const submitPanel = document.getElementById('submitPanel');
+            const trackPanel = document.getElementById('trackPanel');
+            const findPanel = document.getElementById('findPanel');
+
+            function showPanel(panel) {
+                submitPanel.style.display = 'none';
+                trackPanel.style.display = 'none';
+                findPanel.style.display = 'none';
+
+                if (panel === 'submit') {
+                    tabSubmit.classList.add('active');
+                    tabTrack.classList.remove('active');
+                    submitPanel.style.display = '';
+                } else if (panel === 'track') {
+                    tabTrack.classList.add('active');
+                    tabSubmit.classList.remove('active');
+                    trackPanel.style.display = '';
+                } else if (panel === 'find') {
+                    tabTrack.classList.add('active');
+                    tabSubmit.classList.remove('active');
+                    findPanel.style.display = '';
+                }
+            }
+
+            tabSubmit.addEventListener('click', function() { showPanel('submit'); });
+            tabTrack.addEventListener('click', function() { showPanel('track'); });
+
+            document.getElementById('forgotLink').addEventListener('click', function() { showPanel('find'); });
+            document.getElementById('backToTrack').addEventListener('click', function() { showPanel('track'); });
+
+            /* HELPERS */
+            function showResult(el, type, html) {
+                el.className = 'result show ' + type;
+                el.innerHTML = html;
+            }
+            function escapeHtml(s) {
+                return String(s || '').replace(/[&<>"']/g, function(m) {
+                    return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[m];
+                });
+            }
+
+            function ticketCardHtml(t) {
+                const remarks = (t.remarks || '').trim();
+                const remarksHtml = remarks
+                    ? '<span class="remarks-box">' + escapeHtml(remarks) + '</span>'
+                    : '<span class="remarks-box empty">No remarks yet — we will update soon</span>';
+
+                return '<div class="ticket-card">' +
+                    '<div class="ticket-card-head">' +
+                        '<span class="ticket-id-badge">' + escapeHtml(t.ticket_id) + '</span>' +
+                    '</div>' +
+                    '<table class="track-table">' +
+                        '<tr><td>Name</td><td>' + escapeHtml(t.full_name) + '</td></tr>' +
+                        '<tr><td>WhatsApp</td><td>' + escapeHtml(t.whatsapp) + '</td></tr>' +
+                        '<tr><td>Email</td><td>' + escapeHtml(t.email) + '</td></tr>' +
+                        '<tr><td>Message</td><td>' + escapeHtml(t.message) + '</td></tr>' +
+                        '<tr><td>Remarks</td><td>' + remarksHtml + '</td></tr>' +
+                    '</table>' +
+                '</div>';
+            }
+
+            /* ============================================================
+               SUBMIT TICKET
+               ============================================================ */
+            const ticketForm = document.getElementById('ticketForm');
+            const submitBtn = document.getElementById('submitBtn');
+            const submitResult = document.getElementById('submitResult');
+
+            ticketForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const fullName = document.getElementById('full_name').value.trim();
+                const whatsapp = document.getElementById('whatsapp').value.replace(/\D/g, '');
+                const email = document.getElementById('email').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                if (!fullName || whatsapp.length < 10 || !email || !message) {
+                    showResult(submitResult, 'error', '<i class="fas fa-circle-exclamation"></i> Please fill all fields correctly.');
+                    return;
+                }
+
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting...';
+                showResult(submitResult, 'loading', '<i class="fas fa-spinner fa-spin"></i> Submitting your ticket...');
+
+                try {
+                    const formData = new URLSearchParams();
+                    formData.append('action', 'submit');
+                    formData.append('full_name', fullName);
+                    formData.append('whatsapp', whatsapp);
+                    formData.append('email', email);
+                    formData.append('message', message);
+
+                    const res = await fetch(API_URL, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                        body: formData.toString()
+                    });
+                    const data = await res.json();
+
+                    if (data.ok) {
+                        showResult(submitResult, 'success',
+                            '<i class="fas fa-circle-check"></i> ' + escapeHtml(data.message || 'Ticket submitted!') +
+                            '<div class="ticket-box"><small>Your Ticket ID</small>' + escapeHtml(data.ticket_id) + '</div>' +
+                            '<button type="button" class="copy-btn" id="copyTicketBtn"><i class="fas fa-copy"></i> Copy Ticket ID</button>'
+                        );
+                        ticketForm.reset();
+
+                        const copyBtn = document.getElementById('copyTicketBtn');
+                        if (copyBtn) {
+                            copyBtn.addEventListener('click', async function() {
+                                try {
+                                    await navigator.clipboard.writeText(data.ticket_id);
+                                    this.innerHTML = '<i class="fas fa-check"></i> Copied!';
+                                    setTimeout(() => { this.innerHTML = '<i class="fas fa-copy"></i> Copy Ticket ID'; }, 2000);
+                                } catch (err) {
+                                    alert('Ticket ID: ' + data.ticket_id);
+                                }
+                            });
+                        }
+                    } else {
+                        showResult(submitResult, 'error', '<i class="fas fa-circle-xmark"></i> ' + escapeHtml(data.error || 'Submission failed.'));
+                    }
+                } catch (err) {
+                    console.error(err);
+                    showResult(submitResult, 'error', '<i class="fas fa-triangle-exclamation"></i> Could not reach the server. Please try again or contact us directly.');
+                } finally {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Ticket';
+                }
+            });
+
+            /* ============================================================
+               TRACK TICKET
+               ============================================================ */
+            const trackForm = document.getElementById('trackForm');
+            const trackBtn = document.getElementById('trackBtn');
+            const trackResult = document.getElementById('trackResult');
+
+            trackForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const ticketId = document.getElementById('ticket_id').value.trim().toUpperCase();
+                if (!ticketId) {
+                    showResult(trackResult, 'error', '<i class="fas fa-circle-exclamation"></i> Please enter your Ticket ID.');
+                    return;
+                }
+
+                trackBtn.disabled = true;
+                trackBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Checking...';
+                showResult(trackResult, 'loading', '<i class="fas fa-spinner fa-spin"></i> Looking up your ticket...');
+
+                try {
+                    const url = API_URL + '?action=track&ticket_id=' + encodeURIComponent(ticketId);
+                    const res = await fetch(url, { method: 'GET', cache: 'no-store' });
+                    const data = await res.json();
+
+                    if (data.ok && data.ticket) {
+                        showResult(trackResult, 'success',
+                            '<i class="fas fa-circle-check"></i> Ticket found!' +
+                            ticketCardHtml(data.ticket)
+                        );
+                    } else {
+                        showResult(trackResult, 'error', '<i class="fas fa-circle-xmark"></i> ' + escapeHtml(data.error || 'Ticket not found.'));
+                    }
+                } catch (err) {
+                    console.error(err);
+                    showResult(trackResult, 'error', '<i class="fas fa-triangle-exclamation"></i> Could not reach the server. Please try again.');
+                } finally {
+                    trackBtn.disabled = false;
+                    trackBtn.innerHTML = '<i class="fas fa-search"></i> Track Ticket';
+                }
+            });
+
+            /* ============================================================
+               FIND TICKETS (forgot ticket ID)
+               ============================================================ */
+            const findForm = document.getElementById('findForm');
+            const findBtn = document.getElementById('findBtn');
+            const findResult = document.getElementById('findResult');
+            const findEmail = document.getElementById('findEmail');
+            const findWhatsapp = document.getElementById('findWhatsapp');
+            const findEmailGroup = document.getElementById('findEmailGroup');
+            const findWhatsappGroup = document.getElementById('findWhatsappGroup');
+
+            findEmail.addEventListener('change', function() {
+                findEmailGroup.style.display = '';
+                findWhatsappGroup.style.display = 'none';
+            });
+            findWhatsapp.addEventListener('change', function() {
+                findEmailGroup.style.display = 'none';
+                findWhatsappGroup.style.display = '';
+            });
+
+            findForm.addEventListener('submit', async function(e) {
+                e.preventDefault();
+
+                const byWhatsapp = findWhatsapp.checked;
+                let email = '';
+                let whatsapp = '';
+
+                if (byWhatsapp) {
+                    whatsapp = document.getElementById('find_whatsapp').value.replace(/\D/g, '');
+                    if (whatsapp.length < 10) {
+                        showResult(findResult, 'error', '<i class="fas fa-circle-exclamation"></i> Please enter a valid 10-digit WhatsApp number.');
+                        return;
+                    }
+                } else {
+                    email = document.getElementById('find_email').value.trim();
+                    if (!email) {
+                        showResult(findResult, 'error', '<i class="fas fa-circle-exclamation"></i> Please enter your email address.');
+                        return;
+                    }
+                }
+
+                findBtn.disabled = true;
+                findBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Searching...';
+                showResult(findResult, 'loading', '<i class="fas fa-spinner fa-spin"></i> Searching for your tickets...');
+
+                try {
+                    let url = API_URL + '?action=find';
+                    if (byWhatsapp) url += '&whatsapp=' + encodeURIComponent(whatsapp);
+                    else url += '&email=' + encodeURIComponent(email);
+
+                    const res = await fetch(url, { method: 'GET', cache: 'no-store' });
+                    const data = await res.json();
+
+                    if (data.ok && data.tickets && data.tickets.length > 0) {
+                        let html = '<i class="fas fa-circle-check"></i> Found ' + data.tickets.length + ' ticket(s):' +
+                            '<div class="ticket-count"><i class="fas fa-ticket-alt"></i> ' + data.tickets.length + ' ticket(s) found</div>';
+                        data.tickets.forEach(function(t) {
+                            html += ticketCardHtml(t);
+                        });
+                        showResult(findResult, 'success', html);
+                    } else {
+                        showResult(findResult, 'error', '<i class="fas fa-circle-xmark"></i> ' + escapeHtml(data.error || 'No tickets found with these details.'));
+                    }
+                } catch (err) {
+                    console.error(err);
+                    showResult(findResult, 'error', '<i class="fas fa-triangle-exclamation"></i> Could not reach the server. Please try again.');
+                } finally {
+                    findBtn.disabled = false;
+                    findBtn.innerHTML = '<i class="fas fa-search"></i> Find My Tickets';
+                }
+            });
+        })();
+    </script>
+
+</body>
+
+</html>
